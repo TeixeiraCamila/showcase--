@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- Meta Pixel Code -->
     <script>
       !(function (f, b, e, v, n, t, s) {
         if (f.fbq) return;
@@ -36,9 +35,7 @@
         style="display: none"
         src="https://www.facebook.com/tr?id=2499063120584899&ev=PageView&noscript=1"
     /></noscript>
-    <!-- End Meta Pixel Code -->
 
-    <!-- Google tag (gtag.js) -->
     <script
       async
       src="https://www.googletagmanager.com/gtag/js?id=G-DFTR578LMT"
@@ -66,7 +63,7 @@
       rel="stylesheet"
     />
 
-    <link rel="icon" type="image/svg+xml" href="./assets/cats/paw.svg" />
+    <link rel="icon" type="image/webp" href="./assets/favicon.webp" />
 
     <meta
       name="description"
@@ -105,7 +102,7 @@
     <link
       rel="preload"
       as="image"
-      href="./assets/hero-bg.jpg"
+      href="./assets/beans.webp"
       fetchpriority="high"
     />
 
@@ -128,99 +125,27 @@
     <link rel="stylesheet" href="css/cookie-banner.css">
 </head>
   <body>
-    <!-- Floating Cats (Blob Dance) - Global Background -->
-    <div class="floating-cats-container">
-      <img
-        src="./assets/cats/cat1.svg"
-        class="floating-cat floating-cat--1"
-        alt=""
-      />
-      <img
-        src="./assets/cats/cat2.svg"
-        class="floating-cat floating-cat--2"
-        alt=""
-      />
-      <img
-        src="./assets/cats/cat3.svg"
-        class="floating-cat floating-cat--3"
-        alt=""
-      />
-      <img
-        src="./assets/cats/cat4.svg"
-        class="floating-cat floating-cat--4"
-        alt=""
-      />
-      <img
-        src="./assets/cats/cat5.svg"
-        class="floating-cat floating-cat--5"
-        alt=""
-      />
-      <img
-        src="./assets/cats/cat6.svg"
-        class="floating-cat floating-cat--6"
-        alt=""
-      />
-      <img
-        src="./assets/cats/cat1.svg"
-        class="floating-cat floating-cat--7"
-        alt=""
-      />
-      <img
-        src="./assets/cats/cat2.svg"
-        class="floating-cat floating-cat--8"
-        alt=""
-      />
-      <img
-        src="./assets/cats/cat3.svg"
-        class="floating-cat floating-cat--9"
-        alt=""
-      />
-      <img
-        src="./assets/cats/cat4.svg"
-        class="floating-cat floating-cat--10"
-        alt=""
-      />
-      <img
-        src="./assets/cats/cat5.svg"
-        class="floating-cat floating-cat--11"
-        alt=""
-      />
-      <img
-        src="./assets/cats/cat6.svg"
-        class="floating-cat floating-cat--12"
-        alt=""
-      />
-    </div>
+    <div class="floating-cats-container" aria-hidden="true"></div>
 
-    <!-- Navigation -->
     <nav class="nav">
       <div class="nav__container">
         <a href="#home" class="nav__logo">
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <circle cx="11" cy="4" r="2" />
-            <circle cx="18" cy="8" r="2" />
-            <circle cx="20" cy="16" r="2" />
-            <path
-              d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"
-            />
-          </svg>
-          <span>Catpuccino</span>
+          <img src="./assets/logo.svg" alt="" width="1039" height="453" />
         </a>
 
-        <!-- Menu Desktop -->
         <ul class="nav__menu">
           <li><a href="#home" class="nav__link">Home</a></li>
-          <li><a href="#menu" class="nav__link">Menu</a></li>
+          <li>
+            <button type="button" class="nav__link nav__link--modal" data-menu-open>
+              Menu
+            </button>
+          </li>
           <li><a href="#cats" class="nav__link">Cats</a></li>
+          <li><a href="#gallery" class="nav__link">Gallery</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
           <li><a href="#visit" class="nav__link">Visit</a></li>
         </ul>
 
-        <!-- Mobile Toggle -->
         <button class="nav__toggle" aria-label="Open menu">
           <span></span>
           <span></span>
@@ -229,25 +154,12 @@
       </div>
     </nav>
 
-    <!-- Mobile Menu (outside nav) -->
     <div class="nav__mobile-wrap">
       <div class="nav__mobile-backdrop"></div>
       <div class="nav__mobile">
         <div class="nav__mobile-header">
           <a href="#home" class="nav__logo">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-            >
-              <circle cx="11" cy="4" r="2" />
-              <circle cx="18" cy="8" r="2" />
-              <circle cx="20" cy="16" r="2" />
-              <path
-                d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"
-              />
-            </svg>
+            <img src="./assets/logo.webp" alt="" width="32" height="32" />
             <span>Catpuccino</span>
           </a>
           <button class="nav__mobile-close" aria-label="Close menu">
@@ -267,8 +179,17 @@
           <li>
             <a href="#how-it-works" class="nav__mobile-link">How It Works</a>
           </li>
-          <li><a href="#menu" class="nav__mobile-link">Menu</a></li>
+          <li>
+            <button
+              type="button"
+              class="nav__mobile-link nav__mobile-link--modal"
+              data-menu-open
+            >
+              Menu
+            </button>
+          </li>
           <li><a href="#cats" class="nav__mobile-link">Cats</a></li>
+          <li><a href="#gallery" class="nav__mobile-link">Gallery</a></li>
           <li><a href="#adoption" class="nav__mobile-link">Adoption</a></li>
           <li>
             <a href="#experiences" class="nav__mobile-link">Experiences</a>
@@ -276,6 +197,7 @@
           <li>
             <a href="#testimonials" class="nav__mobile-link">Testimonials</a>
           </li>
+          <li><a href="#faq" class="nav__mobile-link">FAQ</a></li>
           <li><a href="#visit" class="nav__mobile-link">Visit</a></li>
           <li><a href="#contact" class="nav__mobile-link">Contact</a></li>
         </ul>
@@ -285,23 +207,33 @@
       </div>
     </div>
 
-    <!-- 1. HERO -->
     <section class="hero" id="home">
-      <div class="hero__bg"></div>
+      <video
+        class="hero__bg"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        poster="./assets/beans.webp"
+        aria-hidden="true"
+      >
+        <source src="./assets/cat.mp4" type="video/mp4" />
+      </video>
       <div class="hero__content">
         <span class="hero__badge">Welcome to</span>
         <h1 class="hero__title">
           <span class="hero__title-accent">Coffee, Cats & Comfort</span>
         </h1>
         <p class="hero__subtitle">
-          Relax, sip great coffee, and connect with rescued cats
+          Sip single-origin coffee and sit with rescued cats
         </p>
         <div class="hero__cta">
           <a href="#visit" class="hero__btn hero__btn--primary"
             >Book Your Spot</a
           >
-          <a href="#how-it-works" class="hero__btn hero__btn--secondary"
-            >Reserve Your Visit</a
+          <a href="#cats" class="hero__btn hero__btn--secondary"
+            >Meet the Cats</a
           >
         </div>
       </div>
@@ -311,23 +243,21 @@
       </div>
     </section>
 
-    <!-- 2. WHAT IS A CAT CAFE -->
     <section class="about" id="about">
       <div class="about__container">
         <div class="about__content">
-          <span class="about__tag">What is a Cat Café?</span>
-          <h2 class="about__title">A Unique Experience</h2>
+          <span class="about__tag">Who We Are</span>
+          <h2 class="about__title">Coffee and Cats, Together</h2>
           <p class="about__text">
-            A cat café is a space where you can enjoy delicious coffee while
-            spending time with adorable rescue cats. It's the perfect blend of
-            specialty coffee culture and feline companionship.
+            Catpuccino pairs a specialty coffee shop with a home for rescue
+            cats. You sip single-origin coffee in the front room. Next door,
+            our resident cats move through a quiet lounge and may settle on
+            your lap.
           </p>
           <p class="about__text">
-            Founded in 2014, Catpuccino was one of the first cat cafés in
-            Brazil. Our cats come from partner NGOs and streets, rescued from
-            abandonment and urban situations. Every cat receives veterinary
-            care, vaccination, and microchipping until they find their forever
-            home.
+            We opened in 2014, one of Brazil's first cat cafés. We take cats
+            from partner NGOs and from the street. Our vet checks each one
+            before we offer them for adoption.
           </p>
           <div class="about__features">
             <div class="about__feature">
@@ -336,7 +266,7 @@
             </div>
             <div class="about__feature">
               <i data-lucide="cat"></i>
-              <span>12 Resident Cats</span>
+              <span>5 Resident Cats</span>
             </div>
             <div class="about__feature">
               <i data-lucide="heart-handshake"></i>
@@ -344,24 +274,83 @@
             </div>
           </div>
         </div>
-        <div class="about__image">
+        <div
+          class="about__image"
+          role="group"
+          tabindex="0"
+          aria-label="Catpuccino interior and outdoor area. Hover or focus to swap the photo"
+        >
           <img
-            src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&h=500&fit=crop"
-            alt="Cozy cat café interior"
+            class="about__image-photo about__image-photo--inside"
+            src="./assets/inside.webp"
+            alt="Cat café interior"
             loading="lazy"
-            width="600"
-            height="500"
+            decoding="async"
+            width="1024"
+            height="1024"
           />
+          <img
+            class="about__image-photo about__image-photo--outside"
+            src="./assets/outside.webp"
+            alt="Cat café outdoor area"
+            loading="lazy"
+            decoding="async"
+            width="1024"
+            height="1024"
+          />
+        </div>
+
+        <div class="about__details">
+          <div class="about__detail">
+            <span class="about__detail-icon" aria-hidden="true"
+              ><i data-lucide="heart-handshake"></i
+            ></span>
+            <h3 class="about__detail-title">The Proposal</h3>
+            <p class="about__detail-text">
+              We give rescue cats a safe place to live and a way to meet
+              people. Every visit pays for food, vet care, and adoption work.
+            </p>
+          </div>
+          <div class="about__detail">
+            <span class="about__detail-icon" aria-hidden="true"
+              ><i data-lucide="history"></i
+            ></span>
+            <h3 class="about__detail-title">Our History</h3>
+            <p class="about__detail-text">
+              We opened in 2014 as one of Brazil's first cat cafés. More than
+              300 cats have since moved from our lounge into permanent homes.
+            </p>
+          </div>
+          <div class="about__detail">
+            <span class="about__detail-icon" aria-hidden="true"
+              ><i data-lucide="cat"></i
+            ></span>
+            <h3 class="about__detail-title">The Concept</h3>
+            <p class="about__detail-text">
+              The café and the lounge are separate rooms. Food stays in the
+              café, sessions are capped at 15 guests, and staff know every cat
+              by name.
+            </p>
+          </div>
+          <div class="about__detail">
+            <span class="about__detail-icon" aria-hidden="true"
+              ><i data-lucide="sparkles"></i
+            ></span>
+            <h3 class="about__detail-title">The Experience</h3>
+            <p class="about__detail-text">
+              Order coffee, spend 30 minutes with the cats, or join a yoga
+              session. Ask us about adopting a cat you meet here.
+            </p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. HOW IT WORKS -->
     <section class="how-it-works" id="how-it-works">
       <div class="how-it-works__container">
         <div class="how-it-works__header">
           <span class="how-it-works__tag">How It Works</span>
-          <h2 class="how-it-works__title">Three Simple Steps</h2>
+          <h2 class="how-it-works__title">How a Visit Works</h2>
         </div>
         <div class="how-it-works__steps">
           <div class="how-it-works__step">
@@ -371,7 +360,7 @@
             <span class="how-it-works__step-number">01</span>
             <h3 class="how-it-works__step-title">Enjoy the Café</h3>
             <p class="how-it-works__step-text">
-              Start with our premium coffee and treats in our cozy café area.
+              Order coffee in the café, then carry your drink into the lounge.
             </p>
           </div>
           <div class="how-it-works__step">
@@ -381,7 +370,7 @@
             <span class="how-it-works__step-number">02</span>
             <h3 class="how-it-works__step-title">Book the Cat Lounge</h3>
             <p class="how-it-works__step-text">
-              Reserve your spot in our separate cat lounge area.
+              Book a 30-minute slot in the cat lounge.
             </p>
           </div>
           <div class="how-it-works__step">
@@ -391,34 +380,56 @@
             <span class="how-it-works__step-number">03</span>
             <h3 class="how-it-works__step-title">Relax & Interact</h3>
             <p class="how-it-works__step-text">
-              Spend time with our cats and maybe find your new best friend!
+              Sit with the cats and ask us about adoption.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 4. THE EXPERIENCE -->
     <section class="experience" id="experience">
       <div class="experience__container">
         <div class="experience__header">
           <span class="experience__tag">The Experience</span>
-          <h2 class="experience__title">Safe & Relaxing Environment</h2>
+          <h2 class="experience__title">Your Visit, Step by Step</h2>
         </div>
         <div class="experience__content">
           <div class="experience__highlight">
             <h3 class="experience__highlight-title">
-              <i data-lucide="shield-check"></i>
-              Our Cat Lounge
+              <i data-lucide="calendar-days"></i>
+              Plan Your Visit
             </h3>
             <p class="experience__highlight-text">
-              Our cat lounge is completely
-              <strong>separate from the café area</strong>, ensuring a calm and
-              safe environment for both cats and visitors. The separation
-              reduces stress for the cats, prevents food-related incidents, and
-              maintains a hygienic space. We follow strict hygiene protocols and
-              limit guest numbers to protect our feline residents' wellbeing.
+              Your visit has two parts: coffee in the café, then time with the
+              cats. Here is what to expect.
             </p>
+            <div class="experience__details">
+              <div class="experience__detail">
+                <i data-lucide="ticket"></i>
+                <h4 class="experience__detail-title">Reservations</h4>
+                <p class="experience__detail-text">
+                  Book a 30-minute slot through the Book Your Visit link.
+                  Walk-ins are welcome when seats remain. Weekend slots fill
+                  first.
+                </p>
+              </div>
+              <div class="experience__detail">
+                <i data-lucide="clock"></i>
+                <h4 class="experience__detail-title">Time With the Cats</h4>
+                <p class="experience__detail-text">
+                  You stay with the cats for 30 minutes. Sit in the café before
+                  or after your slot. Café seating has no time limit.
+                </p>
+              </div>
+              <div class="experience__detail">
+                <i data-lucide="paw-print"></i>
+                <h4 class="experience__detail-title">Meeting the Cats</h4>
+                <p class="experience__detail-text">
+                  Sit low and let the cats come to you. Staff introduce each
+                  cat and tell you which ones enjoy being petted.
+                </p>
+              </div>
+            </div>
             <div class="experience__highlight-stats">
               <div class="experience__highlight-stat">
                 <span class="experience__highlight-stat-number">15</span>
@@ -431,25 +442,55 @@
                 >
               </div>
               <div class="experience__highlight-stat">
-                <span class="experience__highlight-stat-number">$12-25</span>
+                <span class="experience__highlight-stat-number">$15-25</span>
                 <span class="experience__highlight-stat-label"
-                  >Varies by Package</span
+                  >Per Person</span
                 >
               </div>
             </div>
           </div>
           <div class="experience__rules">
-            <h4 class="experience__rules-title">House Rules</h4>
+            <h4 class="experience__rules-title">Visitor Guidelines</h4>
             <ul class="experience__rules-list">
-              <li><i data-lucide="x"></i> No flash photography</li>
-              <li><i data-lucide="x"></i> No picking up cats</li>
-              <li><i data-lucide="x"></i> Keep voices gentle</li>
-              <li><i data-lucide="x"></i> No outside food</li>
               <li>
-                <i data-lucide="x"></i> Children under 12 must be supervised
+                <i data-lucide="heart"></i>
+                <div>
+                  <strong>Respect the animals</strong>
+                  <p>
+                    Let sleeping cats rest. Never chase or corner a cat. Keep
+                    your voice low.
+                  </p>
+                </div>
               </li>
               <li>
-                <i data-lucide="x"></i> Hands must be sanitized before entry
+                <i data-lucide="ban"></i>
+                <div>
+                  <strong>Feeding</strong>
+                  <p>
+                    Don't feed the cats. Staff control all food and treats to
+                    keep their diet safe. No outside food in the cat room.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <i data-lucide="paw-print"></i>
+                <div>
+                  <strong>Interaction</strong>
+                  <p>
+                    Let cats come to you. Don't pick them up or take flash
+                    photos. Sanitize your hands at the door.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <i data-lucide="baby"></i>
+                <div>
+                  <strong>Age restrictions</strong>
+                  <p>
+                    Children under 12 must stay with an adult for the whole
+                    visit.
+                  </p>
+                </div>
               </li>
             </ul>
           </div>
@@ -457,15 +498,126 @@
       </div>
     </section>
 
-    <!-- 5. MENU -->
-    <section class="menu" id="menu">
+    <section class="cats" id="cats">
+      <div class="cats__container">
+        <div class="cats__header">
+          <span class="cats__tag">Meet the Family</span>
+          <h2 class="cats__title">Our Resident Cats</h2>
+          <p class="cats__subtitle">Pick a name, then come meet them</p>
+        </div>
+
+        <div class="cats__grid">
+          <div class="cats__card">
+            <div class="cats__card-image">
+              <img
+                src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=300&h=250&fit=crop"
+                alt="Luna the cat"
+                loading="lazy"
+                width="300"
+                height="250"
+              />
+            </div>
+            <div class="cats__card-info">
+              <h4 class="cats__card-name">Luna</h4>
+              <p class="cats__card-breed">British Shorthair</p>
+              <p class="cats__card-personality">Queen of the café</p>
+            </div>
+          </div>
+          <div class="cats__card">
+            <div class="cats__card-image">
+              <img
+                src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=300&h=250&fit=crop"
+                alt="Milo the cat"
+                loading="lazy"
+                width="300"
+                height="250"
+              />
+            </div>
+            <div class="cats__card-info">
+              <h4 class="cats__card-name">Milo</h4>
+              <p class="cats__card-breed">Orange Tabby</p>
+              <p class="cats__card-personality">Professional napper</p>
+            </div>
+          </div>
+          <div class="cats__card">
+            <div class="cats__card-image">
+              <img
+                src="https://images.unsplash.com/photo-1513245543132-31f507417b26?w=300&h=250&fit=crop"
+                alt="Bella the cat"
+                loading="lazy"
+                width="300"
+                height="250"
+              />
+            </div>
+            <div class="cats__card-info">
+              <h4 class="cats__card-name">Bella</h4>
+              <p class="cats__card-breed">Siamese Mix</p>
+              <p class="cats__card-personality">Social butterfly</p>
+            </div>
+          </div>
+          <div class="cats__card">
+            <div class="cats__card-image">
+              <img
+                src="https://images.unsplash.com/photo-1615796153287-98eacf0abb13?w=300&h=250&fit=crop"
+                alt="Oliver the cat"
+                loading="lazy"
+                width="300"
+                height="250"
+              />
+            </div>
+            <div class="cats__card-info">
+              <h4 class="cats__card-name">Oliver</h4>
+              <p class="cats__card-breed">Maine Coon</p>
+              <p class="cats__card-personality">Gentle giant</p>
+            </div>
+          </div>
+          <div class="cats__card">
+            <div class="cats__card-image">
+              <img
+                src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=300&h=250&fit=crop"
+                alt="Cleo the cat"
+                loading="lazy"
+                width="300"
+                height="250"
+              />
+            </div>
+            <div class="cats__card-info">
+              <h4 class="cats__card-name">Cleo</h4>
+              <p class="cats__card-breed">Persian</p>
+              <p class="cats__card-personality">Fluffy princess</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cats__adoption">
+          <p class="cats__adoption-text">
+            <i data-lucide="heart"></i>
+            Ask us about adopting a cat you meet here.
+          </p>
+          <a href="#adoption" class="cats__adoption-btn"
+            >Learn About Adoption</a
+          >
+        </div>
+      </div>
+    </section>
+
+
+    <dialog class="menu-modal" id="menu-modal" aria-label="Catpuccino menu">
+      <button
+        class="menu-modal__close"
+        type="button"
+        data-menu-close
+        aria-label="Close menu"
+      >
+        <i data-lucide="x"></i>
+      </button>
       <div class="menu__container">
         <div class="menu__header">
           <span class="menu__tag">Our Menu</span>
           <h2 class="menu__title">Coffee & Treats</h2>
           <p class="menu__subtitle">
-            Single-origin specialty coffee from Brazilian farms • Handcrafted
-            beverages • Fresh baked desserts
+            Single-origin coffee from Brazilian farms. We bake the desserts
+            here.
           </p>
         </div>
 
@@ -493,7 +645,6 @@
         </div>
 
         <div class="menu__content">
-          <!-- Drinks -->
           <div
             class="menu__panel menu__panel--active"
             id="drinks"
@@ -641,7 +792,6 @@
             </div>
           </div>
 
-          <!-- Desserts -->
           <div
             class="menu__panel"
             id="desserts"
@@ -779,235 +929,18 @@
           </div>
         </div>
       </div>
-    </section>
+    </dialog>
 
-    <!-- 6. OUR CATS -->
-    <section class="cats" id="cats">
-      <div class="cats__container">
-        <div class="cats__header">
-          <span class="cats__tag">Meet the Family</span>
-          <h2 class="cats__title">Our Resident Cats</h2>
-          <p class="cats__subtitle">12 furry friends waiting to meet you</p>
-        </div>
-
-        <div class="cats__grid">
-          <div class="cats__card">
-            <div class="cats__card-image">
-              <img
-                src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=300&h=250&fit=crop"
-                alt="Luna the cat"
-                loading="lazy"
-                width="300"
-                height="250"
-              />
-            </div>
-            <div class="cats__card-info">
-              <h4 class="cats__card-name">Luna</h4>
-              <p class="cats__card-breed">British Shorthair</p>
-              <p class="cats__card-personality">🧡 Queen of the café</p>
-            </div>
-          </div>
-          <div class="cats__card">
-            <div class="cats__card-image">
-              <img
-                src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=300&h=250&fit=crop"
-                alt="Milo the cat"
-                loading="lazy"
-                width="300"
-                height="250"
-              />
-            </div>
-            <div class="cats__card-info">
-              <h4 class="cats__card-name">Milo</h4>
-              <p class="cats__card-breed">Orange Tabby</p>
-              <p class="cats__card-personality">💛 Professional napper</p>
-            </div>
-          </div>
-          <div class="cats__card">
-            <div class="cats__card-image">
-              <img
-                src="https://images.unsplash.com/photo-1513245543132-31f507417b26?w=300&h=250&fit=crop"
-                alt="Bella the cat"
-                loading="lazy"
-                width="300"
-                height="250"
-              />
-            </div>
-            <div class="cats__card-info">
-              <h4 class="cats__card-name">Bella</h4>
-              <p class="cats__card-breed">Siamese Mix</p>
-              <p class="cats__card-personality">💚 Social butterfly</p>
-            </div>
-          </div>
-          <div class="cats__card">
-            <div class="cats__card-image">
-              <img
-                src="https://images.unsplash.com/photo-1615796153287-98eacf0abb13?w=300&h=250&fit=crop"
-                alt="Oliver the cat"
-                loading="lazy"
-                width="300"
-                height="250"
-              />
-            </div>
-            <div class="cats__card-info">
-              <h4 class="cats__card-name">Oliver</h4>
-              <p class="cats__card-breed">Maine Coon</p>
-              <p class="cats__card-personality">💙 Gentle giant</p>
-            </div>
-          </div>
-          <div class="cats__card">
-            <div class="cats__card-image">
-              <img
-                src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=300&h=250&fit=crop"
-                alt="Cleo the cat"
-                loading="lazy"
-                width="300"
-                height="250"
-              />
-            </div>
-            <div class="cats__card-info">
-              <h4 class="cats__card-name">Cleo</h4>
-              <p class="cats__card-breed">Persian</p>
-              <p class="cats__card-personality">🧡 Fluffy princess</p>
-            </div>
-          </div>
-          <div class="cats__card">
-            <div class="cats__card-image">
-              <img
-                src="https://images.unsplash.com/photo-1606214174585-fe31582dc6ee?w=300&h=250&fit=crop"
-                alt="Leo the cat"
-                loading="lazy"
-                width="300"
-                height="250"
-              />
-            </div>
-            <div class="cats__card-info">
-              <h4 class="cats__card-name">Leo</h4>
-              <p class="cats__card-breed">Bengal Mix</p>
-              <p class="cats__card-personality">💛 Adventure seeker</p>
-            </div>
-          </div>
-          <div class="cats__card">
-            <div class="cats__card-image">
-              <img
-                src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?w=300&h=250&fit=crop"
-                alt="Nala the cat"
-                loading="lazy"
-                width="300"
-                height="250"
-              />
-            </div>
-            <div class="cats__card-info">
-              <h4 class="cats__card-name">Nala</h4>
-              <p class="cats__card-breed">Black Beauty</p>
-              <p class="cats__card-personality">💚 Mystery cuddler</p>
-            </div>
-          </div>
-          <div class="cats__card">
-            <div class="cats__card-image">
-              <img
-                src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=300&h=250&fit=crop"
-                alt="Simba the cat"
-                loading="lazy"
-                width="300"
-                height="250"
-              />
-            </div>
-            <div class="cats__card-info">
-              <h4 class="cats__card-name">Simba</h4>
-              <p class="cats__card-breed">Orange Tabby</p>
-              <p class="cats__card-personality">💙 Playful prince</p>
-            </div>
-          </div>
-          <div class="cats__card">
-            <div class="cats__card-image">
-              <img
-                src="https://images.unsplash.com/photo-1518882605630-8eb936a8c813?w=300&h=250&fit=crop"
-                alt="Willow the cat"
-                loading="lazy"
-                width="300"
-                height="250"
-              />
-            </div>
-            <div class="cats__card-info">
-              <h4 class="cats__card-name">Willow</h4>
-              <p class="cats__card-breed">Grey Tabby</p>
-              <p class="cats__card-personality">🧡 Tree climber</p>
-            </div>
-          </div>
-          <div class="cats__card">
-            <div class="cats__card-image">
-              <img
-                src="https://images.unsplash.com/photo-1519052537078-e6302a4968ef?w=300&h=250&fit=crop"
-                alt="Charlie the cat"
-                loading="lazy"
-                width="300"
-                height="250"
-              />
-            </div>
-            <div class="cats__card-info">
-              <h4 class="cats__card-name">Charlie</h4>
-              <p class="cats__card-breed">Tuxedo</p>
-              <p class="cats__card-personality">💛 Tuxedo gentleman</p>
-            </div>
-          </div>
-          <div class="cats__card">
-            <div class="cats__card-image">
-              <img
-                src="https://images.unsplash.com/photo-1529778873920-4da4926a7071?w=300&h=250&fit=crop"
-                alt="Lola the cat"
-                loading="lazy"
-                width="300"
-                height="250"
-              />
-            </div>
-            <div class="cats__card-info">
-              <h4 class="cats__card-name">Lola</h4>
-              <p class="cats__card-breed">Calico</p>
-              <p class="cats__card-personality">💚 Spotted diva</p>
-            </div>
-          </div>
-          <div class="cats__card">
-            <div class="cats__card-image">
-              <img
-                src="https://images.unsplash.com/photo-1511275539165-cc46b4039213?w=300&h=250&fit=crop"
-                alt="Max the cat"
-                loading="lazy"
-                width="300"
-                height="250"
-              />
-            </div>
-            <div class="cats__card-info">
-              <h4 class="cats__card-name">Max</h4>
-              <p class="cats__card-breed">Russian Blue</p>
-              <p class="cats__card-personality">💙 Quiet observer</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="cats__adoption">
-          <p class="cats__adoption-text">
-            <i data-lucide="heart"></i>
-            Falling in love? Our cats are available for adoption!
-          </p>
-          <a href="#adoption" class="cats__adoption-btn"
-            >Learn About Adoption</a
-          >
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. ADOPTION MISSION -->
     <section class="adoption" id="adoption">
       <div class="adoption__container">
         <div class="adoption__content">
           <span class="adoption__tag">Adoption Program</span>
-          <h2 class="adoption__title">Every Cat Deserves a Forever Home</h2>
+          <h2 class="adoption__title">We Place Cats With Families</h2>
           <p class="adoption__text">
-            All our cats are rescued from streets and partner NGOs. Each cat
-            receives full veterinary care—vaccination, deworming, neutering, and
-            microchipping—before becoming available for adoption. We carefully
-            match cats with families through our thorough adoption process.
+            We rescue cats from the street and from partner NGOs. Our vet
+            vaccinates and deworms each cat. We neuter and microchip them
+            before adoption. You fill out an application and meet the cat
+            before we approve the match.
           </p>
           <div class="adoption__stats">
             <div class="adoption__stat">
@@ -1023,17 +956,16 @@
               <span class="adoption__stat-label">Partner NGOs</span>
             </div>
           </div>
-          <a href="#contact" class="adoption__btn">Start Adoption Process</a>
+          <a href="#contact" class="adoption__btn">Apply to Adopt</a>
         </div>
       </div>
     </section>
 
-    <!-- 8. EXPERIENCES -->
     <section class="experiences" id="experiences">
       <div class="experiences__container">
         <div class="experiences__header">
           <span class="experiences__tag">Experiences</span>
-          <h2 class="experiences__title">Special Moments</h2>
+          <h2 class="experiences__title">Book an Experience</h2>
         </div>
 
         <div class="experiences__grid">
@@ -1043,9 +975,8 @@
             </div>
             <h3 class="experiences__card-title">Cat Lounge Visit</h3>
             <p class="experiences__card-text">
-              30-minute session in our dedicated cat lounge. Includes one
-              beverage. Advanced booking recommended—slots fill quickly on
-              weekends!
+              You get 30 minutes in the cat lounge and one drink. Book ahead
+              for weekends; we fill those slots.
             </p>
             <span class="experiences__card-price">$15 per person</span>
           </div>
@@ -1056,9 +987,8 @@
             </div>
             <h3 class="experiences__card-title">Café + Lounge Combo</h3>
             <p class="experiences__card-text">
-              Full experience: enjoy premium coffee in our café area followed by
-              30 minutes in the cat lounge. Perfect for those who want the
-              complete experience.
+              You drink coffee in the café, then spend 30 minutes with the
+              cats.
             </p>
             <span class="experiences__card-price">$22 per person</span>
           </div>
@@ -1069,9 +999,9 @@
             </div>
             <h3 class="experiences__card-title">Cat Yoga (Weekends)</h3>
             <p class="experiences__card-text">
-              45-minute beginner yoga session with our resident cats roaming
-              freely. Instructor-led, suitable for all levels. Limited to 10
-              participants.
+              An instructor leads 45 minutes of yoga with our cats in the
+              room. We cap the class at 10 people. You need no yoga
+              experience.
             </p>
             <span class="experiences__card-price">$25 per person</span>
           </div>
@@ -1079,12 +1009,11 @@
       </div>
     </section>
 
-    <!-- 9. TESTIMONIALS -->
     <section class="testimonials" id="testimonials">
       <div class="testimonials__container">
         <div class="testimonials__header">
           <span class="testimonials__tag">Testimonials</span>
-          <h2 class="testimonials__title">What Our Guests Say</h2>
+          <h2 class="testimonials__title">Guest Reviews</h2>
         </div>
 
         <div class="testimonials__wrapper">
@@ -1292,7 +1221,275 @@
       </div>
     </section>
 
-    <!-- 10. VISIT -->
+    <section class="faq" id="faq">
+      <div class="faq__container">
+        <div class="faq__header">
+          <span class="faq__tag">Good to Know</span>
+          <h2 class="faq__title">Frequently Asked Questions</h2>
+          <p class="faq__subtitle">
+            Reservations, visits, our cats, and how the café works
+          </p>
+        </div>
+
+        <div class="faq__groups">
+          <div class="faq__group">
+            <h3 class="faq__group-title">Reservations</h3>
+            <div class="faq__list">
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span>Do I need a reservation?</span>
+                  <span class="faq__icon" aria-hidden="true"
+                    ><i data-lucide="plus"></i
+                  ></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    Walk-ins are welcome when seats remain. Book a slot for
+                    weekends and holidays.
+                  </p>
+                </div>
+              </details>
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span>How do I book a visit?</span>
+                  <span class="faq__icon" aria-hidden="true"
+                    ><i data-lucide="plus"></i
+                  ></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    Use the Book Your Visit link and send us your preferred
+                    time. We confirm by email.
+                  </p>
+                </div>
+              </details>
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span>Can I change or cancel my booking?</span>
+                  <span class="faq__icon" aria-hidden="true"
+                    ><i data-lucide="plus"></i
+                  ></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    Email us at least 24 hours before your slot. We move your
+                    booking to another time at no cost.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="faq__group">
+            <h3 class="faq__group-title">Visits</h3>
+            <div class="faq__list">
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span>How long does a visit last?</span>
+                  <span class="faq__icon" aria-hidden="true"
+                    ><i data-lucide="plus"></i
+                  ></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    Each lounge session lasts 30 minutes. Café seating has no
+                    time limit.
+                  </p>
+                </div>
+              </details>
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span>What does entry cost?</span>
+                  <span class="faq__icon" aria-hidden="true"
+                    ><i data-lucide="plus"></i
+                  ></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    Entry is $15 per person for 30 minutes in the lounge. You
+                    can enter the café for free.
+                  </p>
+                </div>
+              </details>
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span>Can children visit?</span>
+                  <span class="faq__icon" aria-hidden="true"
+                    ><i data-lucide="plus"></i
+                  ></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    Yes. An adult must stay with children under 12 for the
+                    whole session.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="faq__group">
+            <h3 class="faq__group-title">Our Cats</h3>
+            <div class="faq__list">
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span>Are the cats healthy?</span>
+                  <span class="faq__icon" aria-hidden="true"
+                    ><i data-lucide="plus"></i
+                  ></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    Our vet checks every cat before they join the lounge. Each
+                    one is vaccinated, dewormed, and microchipped.
+                  </p>
+                </div>
+              </details>
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span>Can I pick up a cat?</span>
+                  <span class="faq__icon" aria-hidden="true"
+                    ><i data-lucide="plus"></i
+                  ></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    No. Let the cats come to you. Staff can show you where to
+                    sit and how to wait for them.
+                  </p>
+                </div>
+              </details>
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span>Can I adopt a cat I meet here?</span>
+                  <span class="faq__icon" aria-hidden="true"
+                    ><i data-lucide="plus"></i
+                  ></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    Yes. Tell staff which cat you met. You fill out an
+                    application and meet the cat again before we approve the
+                    match.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="faq__group">
+            <h3 class="faq__group-title">How It Works</h3>
+            <div class="faq__list">
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span>Is the cat lounge separate from the café?</span>
+                  <span class="faq__icon" aria-hidden="true"
+                    ><i data-lucide="plus"></i
+                  ></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    Yes. Food stays in the café. We cap each session at 15
+                    guests and ask everyone to sanitize their hands at the
+                    door.
+                  </p>
+                </div>
+              </details>
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span>Can I bring outside food?</span>
+                  <span class="faq__icon" aria-hidden="true"
+                    ><i data-lucide="plus"></i
+                  ></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    No. You can buy drinks and desserts in the café, but food
+                    never enters the lounge.
+                  </p>
+                </div>
+              </details>
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span>When are you open?</span>
+                  <span class="faq__icon" aria-hidden="true"
+                    ><i data-lucide="plus"></i
+                  ></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    Monday to Friday, 2:00 PM to 8:00 PM. Saturday and Sunday,
+                    9:00 AM to 8:00 PM.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="gallery__container">
+        <div class="gallery__header">
+          <span class="gallery__tag">Gallery</span>
+          <h2 class="gallery__title">A Look Inside Catpuccino</h2>
+          <p class="gallery__subtitle">
+            The café, the cats, and the room they live in
+          </p>
+        </div>
+        <div class="gallery__grid">
+          <button class="gallery__item" type="button" aria-label="Enlarge photo 1">
+            <img src="./assets/photos/photo1.jpg" alt="Catpuccino gallery photo 1" loading="lazy" decoding="async" width="1024" height="1024" />
+          </button>
+          <button class="gallery__item" type="button" aria-label="Enlarge photo 2">
+            <img src="./assets/photos/photo2.jpg" alt="Catpuccino gallery photo 2" loading="lazy" decoding="async" width="1024" height="1024" />
+          </button>
+          <button class="gallery__item" type="button" aria-label="Enlarge photo 3">
+            <img src="./assets/photos/photo3.jpg" alt="Catpuccino gallery photo 3" loading="lazy" decoding="async" width="1024" height="1024" />
+          </button>
+          <button class="gallery__item" type="button" aria-label="Enlarge photo 4">
+            <img src="./assets/photos/photo4.jpg" alt="Catpuccino gallery photo 4" loading="lazy" decoding="async" width="1024" height="1024" />
+          </button>
+          <button class="gallery__item" type="button" aria-label="Enlarge photo 5">
+            <img src="./assets/photos/photo5.jpg" alt="Catpuccino gallery photo 5" loading="lazy" decoding="async" width="1376" height="768" />
+          </button>
+          <button class="gallery__item" type="button" aria-label="Enlarge photo 6">
+            <img src="./assets/photos/photo6.jpg" alt="Catpuccino gallery photo 6" loading="lazy" decoding="async" width="1024" height="1024" />
+          </button>
+          <button class="gallery__item" type="button" aria-label="Enlarge photo 7">
+            <img src="./assets/photos/photo7.jpg" alt="Catpuccino gallery photo 7" loading="lazy" decoding="async" width="1024" height="1024" />
+          </button>
+          <button class="gallery__item" type="button" aria-label="Enlarge photo 8">
+            <img src="./assets/photos/photo8.jpg" alt="Catpuccino gallery photo 8" loading="lazy" decoding="async" width="1376" height="768" />
+          </button>
+          <button class="gallery__item" type="button" aria-label="Enlarge photo 9">
+            <img src="./assets/photos/photo9.jpg" alt="Catpuccino gallery photo 9" loading="lazy" decoding="async" width="1024" height="1024" />
+          </button>
+          <button class="gallery__item gallery__item--wide" type="button" aria-label="Enlarge photo 10">
+            <img src="./assets/photos/photo10.jpg" alt="Catpuccino gallery photo 10" loading="lazy" decoding="async" width="1376" height="768" />
+          </button>
+          <button class="gallery__item" type="button" aria-label="Enlarge photo 11">
+            <img src="./assets/photos/photo11.jpg" alt="Catpuccino gallery photo 11" loading="lazy" decoding="async" width="1024" height="1024" />
+          </button>
+        </div>
+      </div>
+      <dialog class="gallery__lightbox" aria-label="Photo viewer">
+        <button class="gallery__lightbox-close" type="button" aria-label="Close photo">
+          <i data-lucide="x"></i>
+        </button>
+        <div class="gallery__lightbox-content">
+          <button class="gallery__lightbox-nav gallery__lightbox-nav--prev" type="button" aria-label="Previous photo">
+            <i data-lucide="chevron-left"></i>
+          </button>
+          <img class="gallery__lightbox-image" alt="" />
+          <button class="gallery__lightbox-nav gallery__lightbox-nav--next" type="button" aria-label="Next photo">
+            <i data-lucide="chevron-right"></i>
+          </button>
+        </div>
+      </dialog>
+    </section>
+
     <section class="visit" id="visit">
       <div class="visit__container">
         <div class="visit__header">
@@ -1350,12 +1547,11 @@
       </div>
     </section>
 
-    <!-- 11. CONTACT -->
     <section class="contact" id="contact">
       <div class="contact__container">
         <div class="contact__header">
-          <span class="contact__tag">Get in Touch</span>
-          <h2 class="contact__title">Contact Us</h2>
+          <span class="contact__tag">Questions</span>
+          <h2 class="contact__title">Write to Us</h2>
         </div>
 
         <div class="contact__content">
@@ -1421,13 +1617,13 @@
             </div>
             <div class="contact__social">
               <a href="#" class="contact__social-link" aria-label="Instagram">
-                <img src="./assets/sociais/instagran.svg" alt="Instagram" />
+                <img src="./assets/sociais/instagran.svg" loading="lazy" decoding="async" width="24" height="24" alt="Instagram" />
               </a>
               <a href="#" class="contact__social-link" aria-label="Facebook">
-                <img src="./assets/sociais/facebook.svg" alt="Facebook" />
+                <img src="./assets/sociais/facebook.svg" loading="lazy" decoding="async" width="24" height="24" alt="Facebook" />
               </a>
               <a href="#" class="contact__social-link" aria-label="YouTube">
-                <img src="./assets/sociais/youtube.svg" alt="YouTube" />
+                <img src="./assets/sociais/youtube.svg" loading="lazy" decoding="async" width="24" height="24" alt="YouTube" />
               </a>
             </div>
           </div>
@@ -1435,24 +1631,21 @@
       </div>
     </section>
 
-    <!-- 12. FINAL CTA -->
     <section class="final-cta">
       <div class="final-cta__container">
         <h2 class="final-cta__title">
-          Take a Break. Meet Our Cats. Enjoy Great Coffee.
+          Book a visit and meet the cats
         </h2>
         <p class="final-cta__text">
-          Book your visit today and experience the purr-fect combination
+          Pick a 30-minute slot. We'll hold a seat for you.
         </p>
         <a href="#visit" class="final-cta__btn">Book Your Visit Today</a>
       </div>
     </section>
 
-    <!-- 13. FOOTER -->
     <footer class="footer">
       <div class="footer__container">
         <div class="footer__grid">
-          <!-- About Column -->
           <div class="footer__column">
             <h4 class="footer__column-title">
               <i data-lucide="cat"></i> About
@@ -1464,7 +1657,6 @@
             </ul>
           </div>
 
-          <!-- Experience Column -->
           <div class="footer__column">
             <h4 class="footer__column-title">
               <i data-lucide="cat"></i> Experience
@@ -1472,11 +1664,12 @@
             <ul class="footer__links">
               <li><a href="#how-it-works">How It Works</a></li>
               <li><a href="#experience">House Rules</a></li>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#gallery">Gallery</a></li>
               <li><a href="#cats">Meet the Cats</a></li>
             </ul>
           </div>
 
-          <!-- Visit Column -->
           <div class="footer__column">
             <h4 class="footer__column-title">
               <i data-lucide="map-pin"></i> Visit
@@ -1488,7 +1681,6 @@
             </ul>
           </div>
 
-          <!-- Contact Column -->
           <div class="footer__column">
             <h4 class="footer__column-title">
               <i data-lucide="mail"></i> Contact
@@ -1522,15 +1714,14 @@
       </div>
     </footer>
 
-    <!-- Lucide Icons (UI icons) -->
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
     />
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
     <script src="./js/script.js" defer></script>
-  <!-- Cookie consent -->
 <aside class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Notice and cookie consent" aria-describedby="cookie-banner-text">
   <p class="cookie-banner__text" id="cookie-banner-text">
     Notice: this page is a demo template (mockup). It is not functional and is
@@ -1542,7 +1733,6 @@
     <button type="button" class="cookie-banner__btn" data-cookie-action="dismiss">Dismiss</button>
   </div>
 </aside>
-
 
   <script src="js/cookie-banner.js"></script>
 </body>
