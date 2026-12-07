@@ -78,8 +78,6 @@
 	<body>
 		<div class="loader" id="loader" aria-hidden="true"></div>
 
-		<!-- <a href="#introduction" class="skip-link">Skip to main content</a> -->
-
 		<header class="header" role="banner">
 			<div class="header__container container">
 				<div class="header__logo">
@@ -95,7 +93,7 @@
 					</picture>
 				</div>
 
-				<button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+				<button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
 					<span class="menu-toggle__bar"></span>
 					<span class="menu-toggle__bar"></span>
 					<span class="menu-toggle__bar"></span>
@@ -103,46 +101,24 @@
 
 				<nav class="header__nav" role="navigation" aria-label="Main navigation">
 					<ul class="header__menu">
-						<li class="header__menu-item"><a href="#introduction">Home</a></li>
+						<li class="header__menu-item"><a href="#introduction" aria-current="true">Home</a></li>
 						<li class="header__menu-item">
-							<a href="#project">Propriedades</a>
+							<a href="#project">Properties</a>
 						</li>
 						<li class="header__menu-item">
-							<a href="#quality">Comprar</a>
+							<a href="#quality">Buy</a>
 						</li>
 						<li class="header__menu-item">
-							<a href="#about">Vender</a>
+							<a href="#about">Sell</a>
 						</li>
 						<li class="header__menu-item">
-							<a href="#project">Alugar</a>
+							<a href="#project">Rent</a>
 						</li>
 					</ul>
 				</nav>
 
-				<div class="header__login">
-					<div class="notice-wrap">
-						<button
-							class="header__login-btn"
-							aria-label="Get started with SK Builders"
-							data-notice-toggle
-						>
-							Get Started
-						</button>
-						<div class="notice-card" data-notice-card role="dialog" aria-live="polite">
-							<button
-								class="notice-card__close"
-								type="button"
-								aria-label="Fechar aviso"
-								data-notice-close
-							>
-								<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-							</button>
-							<p class="notice-card__text" id="notice-card-text">
-								Aviso: esta página é apenas um template de demonstração (mockup),
-								não é funcional e não está associada a nenhum serviço real.
-							</p>
-						</div>
-					</div>
+				<div class="header__cta">
+					<a href="#about" class="header__cta-btn">Get Started</a>
 				</div>
 			</div>
 		</header>
@@ -616,27 +592,28 @@
 				</ul>
 			</nav>
 
+			<p class="footer__notice">Demo template only — this page is a mockup, it is not functional and is not associated with any real service.</p>
+
 			<a href="../../index.html" class="back-button">← Voltar ao Showcase</a>
 		</footer>
 
 		<div class="menu-overlay" id="menu-overlay"></div>
-		<nav class="mobile-menu" id="mobile-menu" aria-label="Menu mobile">
-			<button class="mobile-menu__close" aria-label="Fechar menu">
+		<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile menu">
+			<button class="mobile-menu__close" aria-label="Close menu">
 				<span></span>
 				<span></span>
 			</button>
 			<ul class="mobile-menu__list">
-				<li><a href="#introduction">Home</a></li>
-				<li><a href="#project">Propriedades</a></li>
-				<li><a href="#quality">Comprar</a></li>
-				<li><a href="#about">Vender</a></li>
-				<li><a href="#project">Alugar</a></li>
+				<li><a href="#introduction" aria-current="true">Home</a></li>
+				<li><a href="#project">Properties</a></li>
+				<li><a href="#quality">Buy</a></li>
+				<li><a href="#about">Sell</a></li>
+				<li><a href="#project">Rent</a></li>
 			</ul>
-			<button class="mobile-menu__cta">Get Started</button>
+			<a href="#about" class="mobile-menu__cta">Get Started</a>
 		</nav>
 
 		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 		<script src="./js/script.js"></script>
-	<!-- Cookie consent -->
 </body>
 </html>

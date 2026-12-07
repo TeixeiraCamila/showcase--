@@ -108,7 +108,7 @@ const menuToggle = document.querySelector('.menu-toggle');
 const mobileMenu = document.querySelector('.mobile-menu');
 const menuOverlay = document.querySelector('.menu-overlay');
 const menuClose = document.querySelector('.mobile-menu__close');
-const menuLinks = document.querySelectorAll('.mobile-menu__list a');
+const menuLinks = document.querySelectorAll('.mobile-menu__list a, .mobile-menu__cta');
 
 function openMenu() {
 	menuToggle.setAttribute('aria-expanded', 'true');
@@ -142,40 +142,33 @@ document.addEventListener('keydown', (e) => {
 	}
 });
 
-// NOTICE CARD
-const noticeToggle = document.querySelector('[data-notice-toggle]');
-const noticeCard = document.querySelector('[data-notice-card]');
+// SCROLLSPY
+// Marca o link da seção visível no menu desktop e no mobile
+const spySections = document.querySelectorAll("section[id]");
+const spyLinks = document.querySelectorAll(".header__menu a, .mobile-menu__list a");
 
-function openNotice() {
-	if (!noticeCard) return;
-	noticeCard.classList.add('is-open');
+function setActiveLink(sectionId) {
+  const target = `#${sectionId}`;
+  if (![...spyLinks].some((link) => link.getAttribute("href") === target)) return;
+
+  spyLinks.forEach((link) => {
+    const isActive = link.getAttribute("href") === target;
+    link.classList.toggle("is-active", isActive);
+    if (isActive) {
+      link.setAttribute("aria-current", "true");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  });
 }
 
-function closeNotice() {
-	if (!noticeCard) return;
-	noticeCard.classList.remove('is-open');
-}
+const spyObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) setActiveLink(entry.target.id);
+    });
+  },
+  { rootMargin: "-40% 0px -55% 0px" },
+);
 
-noticeToggle?.addEventListener('click', (event) => {
-	event.stopPropagation();
-	if (noticeCard?.classList.contains('is-open')) {
-		closeNotice();
-	} else {
-		openNotice();
-	}
-});
-
-noticeCard?.querySelector('[data-notice-close]')?.addEventListener('click', (event) => {
-	event.stopPropagation();
-	closeNotice();
-});
-
-document.addEventListener('click', (event) => {
-	if (noticeCard && !noticeCard.contains(event.target)) {
-		closeNotice();
-	}
-});
-
-document.addEventListener('keydown', (event) => {
-	if (event.key === 'Escape') closeNotice();
-});
+spySections.forEach((section) => spyObserver.observe(section));
