@@ -89,6 +89,12 @@ function updateBulb(theme) {
   bulb.style.stroke = color
 }
 
+// Local = localhost, 127.0.0.1, .local ou file:// (hostname vazio)
+function isLocalHost() {
+  const hostname = window.location.hostname
+  return !hostname || hostname === 'localhost' || hostname === '127.0.0.1' || hostname.endsWith('.local')
+}
+
 function initCatalog() {
   // Request real do catálogo (promise iniciada no <head> do index.html)
   const request = window.__catalog_request ||
@@ -97,10 +103,10 @@ function initCatalog() {
   request
     .then((data) => {
       allProjects = data.projects
-      // Filtro inicial = defaultCategory do catálogo (landing), sincronizado com o badge
-      currentCategory = data.defaultCategory || 'all'
+      // Local: filtro inicial em "all"; produção: defaultCategory do catálogo
+      currentCategory = isLocalHost() ? 'all' : (data.defaultCategory || 'all')
       renderCategories(data.categories, currentCategory)
-      filterProjects(currentCategory, { animate: false })
+        (currentCategory, { animate: false })
     })
     .catch((error) => {
       console.error('Erro ao carregar o catálogo:', error)
