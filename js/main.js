@@ -106,7 +106,7 @@ function initCatalog() {
       // Local: filtro inicial em "all"; produção: defaultCategory do catálogo
       currentCategory = isLocalHost() ? 'all' : (data.defaultCategory || 'all')
       renderCategories(data.categories, currentCategory)
-        (currentCategory, { animate: false })
+      filterProjects(currentCategory, { animate: false })
     })
     .catch((error) => {
       console.error('Erro ao carregar o catálogo:', error)
