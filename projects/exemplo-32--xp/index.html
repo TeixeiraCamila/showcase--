@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Windows XP Desktop</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/xp.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <main class="desktop">
+
+    <!-- Ícones da área de trabalho -->
+    <section class="desktop-icons">
+
+      <button class="desktop-icon" data-window="computer">
+        <span class="icon-image">🖥️</span>
+        <span>Meu computador</span>
+      </button>
+
+      <button class="desktop-icon" data-window="documents">
+        <span class="icon-image">📁</span>
+        <span>Meus documentos</span>
+      </button>
+
+      <button class="desktop-icon" data-window="browser">
+        <span class="icon-image">🌐</span>
+        <span>Internet Explorer</span>
+      </button>
+
+      <button class="desktop-icon" data-window="notepad">
+        <span class="icon-image">📝</span>
+        <span>Bloco de notas</span>
+      </button>
+
+      <button class="desktop-icon" data-window="recycle">
+        <span class="icon-image">🗑️</span>
+        <span>Lixeira</span>
+      </button>
+
+    </section>
+
+    <!-- Janelas -->
+    <section class="windows-area">
+
+      <div class="window app-window" id="computer">
+        <div class="title-bar">
+          <div class="title-bar-text">Meu computador</div>
+          <div class="title-bar-controls">
+            <button aria-label="Minimizar" data-action="minimize"></button>
+            <button aria-label="Maximizar" data-action="maximize"></button>
+            <button aria-label="Fechar" data-action="close"></button>
+          </div>
+        </div>
+
+        <div class="window-body">
+          <h4>Meu computador</h4>
+          <hr>
+          <p>Dispositivos de armazenamento:</p>
+          <div class="folder-item">💽 Disco local (C:)</div>
+          <div class="folder-item">💿 Unidade de CD (D:)</div>
+        </div>
+      </div>
+
+      <div class="window app-window" id="documents">
+        <div class="title-bar">
+          <div class="title-bar-text">Meus documentos</div>
+          <div class="title-bar-controls">
+            <button aria-label="Minimizar" data-action="minimize"></button>
+            <button aria-label="Maximizar" data-action="maximize"></button>
+            <button aria-label="Fechar" data-action="close"></button>
+          </div>
+        </div>
+
+        <div class="window-body">
+          <h4>Meus documentos</h4>
+          <hr>
+          <div class="folder-item">📁 Minhas imagens</div>
+          <div class="folder-item">📁 Minhas músicas</div>
+          <div class="folder-item">📁 Meus arquivos</div>
+        </div>
+      </div>
+
+      <div class="window app-window" id="browser">
+        <div class="title-bar">
+          <div class="title-bar-text">Internet Explorer</div>
+          <div class="title-bar-controls">
+            <button aria-label="Minimizar" data-action="minimize"></button>
+            <button aria-label="Maximizar" data-action="maximize"></button>
+            <button aria-label="Fechar" data-action="close"></button>
+          </div>
+        </div>
+
+        <div class="window-body browser-body">
+          <div class="browser-toolbar">
+            <button id="browser-back">←</button>
+            <button id="browser-forward">→</button>
+            <button id="browser-reload">↻</button>
+            <input id="browser-url" value="https://www.google.com">
+            <button id="browser-go">Ir</button>
+          </div>
+          <iframe
+            id="browser-frame"
+            title="Navegador"
+            src="about:blank">
+          </iframe>
+        </div>
+      </div>
+
+      <div class="window app-window" id="notepad">
+        <div class="title-bar">
+          <div class="title-bar-text">Bloco de notas</div>
+          <div class="title-bar-controls">
+            <button aria-label="Minimizar" data-action="minimize"></button>
+            <button aria-label="Maximizar" data-action="maximize"></button>
+            <button aria-label="Fechar" data-action="close"></button>
+          </div>
+        </div>
+
+        <div class="window-body">
+          <textarea class="notepad-content" placeholder="Digite aqui..."></textarea>
+        </div>
+      </div>
+
+      <div class="window app-window" id="recycle">
+        <div class="title-bar">
+          <div class="title-bar-text">Lixeira</div>
+          <div class="title-bar-controls">
+            <button aria-label="Minimizar" data-action="minimize"></button>
+            <button aria-label="Maximizar" data-action="maximize"></button>
+            <button aria-label="Fechar" data-action="close"></button>
+          </div>
+        </div>
+        <div class="window-body">
+          <p>A lixeira está vazia.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Menu iniciar -->
+    <div class="start-menu" id="start-menu">
+
+      <div class="start-menu-header">
+        <strong>Windows XP</strong>
+      </div>
+
+      <div class="start-menu-content">
+        <div class="start-menu-left">
+          <button data-window="browser">🌐 Internet Explorer</button>
+          <button data-window="notepad">📝 Bloco de notas</button>
+          <button data-window="computer">🖥️ Meu computador</button>
+          <button data-window="documents">📁 Meus documentos</button>
+        </div>
+
+        <div class="start-menu-right">
+          <strong>Meu computador</strong>
+          <button data-window="documents">📁 Meus documentos</button>
+          <button data-window="computer">🖥️ Meu computador</button>
+          <button data-window="recycle">🗑️ Lixeira</button>
+        </div>
+      </div>
+
+      <div class="start-menu-footer">
+        <span>👤 Usuário</span>
+        <button id="shutdown">Desligar</button>
+      </div>
+
+    </div>
+
+    <!-- Barra de tarefas -->
+    <footer class="taskbar">
+
+      <button class="start-button" id="start-button">
+        <span>🪟</span> iniciar
+      </button>
+
+      <div class="taskbar-divider"></div>
+
+      <div class="taskbar-windows" id="taskbar-windows"></div>
+
+      <div class="system-tray">
+        <span>🔊</span>
+        <span>🌐</span>
+        <span id="clock">00:00</span>
+      </div>
+
+    </footer>
+
+  </main>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
