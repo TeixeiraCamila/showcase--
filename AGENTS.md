@@ -48,8 +48,8 @@ Sem build step — só servir a raiz.
 ## Auditoria / melhoria de projetos
 Aplicar apenas em `projects/exemplo-NN--name/` — **nunca** no core da galeria (`css/main.css`, `js/main.js`, `index.html` raiz desses carregam de um jeito diferente). Referência: `exemplo-02--real-state`. Produção: `https://showcase-theta-opal.vercel.app`; canonical de cada projeto = `<domain>/projects/<name>/`.
 
-### Padrão de cookies/tracking (se presente)
-Projetos auditados seguem o padrão LGPD: Meta Pixel (`fbq`) + Google Analytics (`gtag`) no `<head>` **acompanhados** de banner de consentimento (`<aside class="cookie-banner">`, `js/cookie-banner.js`, `css/cookie-banner.css`). Ao auditar: repetir o padrão OU remover os trackers por completo (ex.: pomodoro removeu tudo) — **nunca** deixar tracker sem banner.
+### Padrão de cookies/tracking
+Sem Meta Pixel, sem Google Analytics e sem banner de cookies em nenhum projeto. Única medição: Vercel Analytics (cookieless) só no `index.html` raiz, via `/_vercel/insights/script.js`. Preferência de tema em `localStorage` é funcional/essencial e dispensa banner. Tracker novo só com carregamento pós-aceite explícito — nunca snippet estático no `<head>`.
 
 ### 1. SEO (`<head>`)
 - Garantir `<html lang>`, viewport, `<meta name="description">` e `<title>` adequados
