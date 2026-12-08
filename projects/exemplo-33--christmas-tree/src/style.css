@@ -1,0 +1,217 @@
+:root {
+  /* Tons lidos das fotos da copa (#0d130e) e da casca (#2a180f). */
+  --scene-bg: #0d130e;
+  --text: #ece7d9;
+  --text-muted: rgba(236, 231, 217, 0.62);
+  --gold: #d9a441;
+  --button-bg: rgba(236, 231, 217, 0.07);
+  --button-bg-hover: rgba(236, 231, 217, 0.14);
+  --button-border: rgba(236, 231, 217, 0.28);
+
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: dark;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* background: var(--scene-bg); */
+  color: var(--text);
+}
+
+.christmas {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow: hidden;
+  /* background: var(--scene-bg); */
+}
+
+/* Cabeçalho sobre a cena */
+.christmas__header {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 28px;
+  pointer-events: none;
+}
+
+.christmas__logo {
+  color: var(--text);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  text-transform: uppercase;
+  pointer-events: auto;
+}
+
+.christmas__year {
+  color: var(--gold);
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+/* Cena 3D em tela cheia */
+.christmas__scene {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+
+.christmas__canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.christmas__canvas canvas {
+  display: block;
+  cursor: grab;
+}
+
+.christmas__canvas canvas:active {
+  cursor: grabbing;
+}
+
+/* Texto sobre a cena; não bloqueia arrastar a câmera */
+.christmas__content {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 6%;
+  z-index: 2;
+  max-width: 26rem;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.christmas__eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--gold);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+}
+
+.christmas__title {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.christmas__description {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+/* Botão de rotação */
+.christmas__rotation_button {
+  position: absolute;
+  inset-block-end: 76px;
+  inset-inline-start: 50%;
+  z-index: 4;
+  padding: 10px 20px;
+  border: 1px solid var(--button-border);
+  border-radius: 999px;
+  background: var(--button-bg);
+  backdrop-filter: blur(8px);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transform: translateX(-50%);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.christmas__rotation_button:hover {
+  background: var(--button-bg-hover);
+}
+
+.christmas__rotation_button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.christmas__rotation_button[aria-pressed='false'] {
+  border-color: var(--gold);
+}
+
+/* Rodapé sobre a cena */
+.christmas__footer {
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 28px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  pointer-events: none;
+}
+
+.christmas__hint {
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 768px) {
+  .christmas__header {
+    padding: 16px 20px;
+  }
+
+  .christmas__content {
+    inset-block-start: 11%;
+    inset-inline-start: 50%;
+    width: max-content;
+    max-width: 86vw;
+    text-align: center;
+    transform: translateX(-50%);
+  }
+
+  .christmas__title {
+    margin-bottom: 8px;
+  }
+
+  .christmas__description {
+    font-size: 0.95rem;
+  }
+
+  .christmas__rotation_button {
+    inset-block-end: 64px;
+  }
+
+  .christmas__footer {
+    justify-content: center;
+    padding: 12px 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .christmas__hint {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .christmas__rotation_button {
+    padding: 8px 14px;
+    font-size: 0.85rem;
+  }
+
+  .christmas__footer span:last-child {
+    display: none;
+  }
+}

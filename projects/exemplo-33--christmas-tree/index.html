@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Explore uma árvore de Natal interativa em 3D."
+    />
+
+    <title>Christmas Tree Experience</title>
+  </head>
+
+  <body>
+    <main class="christmas">
+
+      <header class="christmas__header">
+        <a href="/" class="christmas__logo">
+          Christmas Experience
+        </a>
+
+        <span class="christmas__year">2026</span>
+      </header>
+
+      <section class="christmas__scene">
+        <div
+          class="christmas__canvas"
+          id="christmas_canvas"
+          aria-label="Árvore de Natal interativa em 3D"
+        ></div>
+
+        <div class="christmas__content">
+          <span class="christmas__eyebrow">
+            A little Christmas magic
+          </span>
+
+          <h1 class="christmas__title">
+            Merry Christmas
+          </h1>
+
+          <p class="christmas__description">
+            A little world full of lights, snow and magic.
+          </p>
+        </div>
+      </section>
+
+      <button
+        type="button"
+        class="christmas__rotation_button"
+        id="toggle_rotation"
+        aria-pressed="true"
+      >
+        Pause rotation
+      </button>
+
+      <footer class="christmas__footer">
+        <span>Made with Three.js</span>
+        <span class="christmas__hint">Arraste para girar · Role para zoom</span>
+        <span>Happy Holidays ✦</span>
+      </footer>
+
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
