@@ -1,373 +1,447 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-	<head>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
 
-		<meta charset="UTF-8" />
-		<meta http-equiv="X-UA-Compatible" content="ie=edge" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-		
-		<link rel="shortcut icon" href="./assets/favicon.svg" type="image/x-icon" />
-		<meta name="description" content="Notely cria cadernos personalizados que inspiram sua criatividade. Cada página é uma tela em branco para suas ideias únicas." />
-		<link rel="canonical" href="https://showcase-theta-opal.vercel.app/projects/exemplo-04--notely/" />
-		<meta property="og:type" content="website" />
-		<meta property="og:url" content="https://showcase-theta-opal.vercel.app/projects/exemplo-04--notely/" />
-		<meta property="og:title" content="Notely - Your Story, Your Notebook | Personalized Design" />
-		<meta property="og:description" content="Crie cadernos personalizados que inspiram sua criatividade. Cada página é uma tela em branco para suas ideias únicas." />
-		<meta property="og:image" content="https://showcase-theta-opal.vercel.app/projects/exemplo-04--notely/preview.png" />
-		<meta property="og:locale" content="en_US" />
-		<meta property="og:site_name" content="Showcase" />
-		<meta name="twitter:card" content="summary" />
-		<meta name="twitter:title" content="Notely - Your Story, Your Notebook | Personalized Design" />
-		<meta name="twitter:description" content="Crie cadernos personalizados que inspiram sua criatividade." />
-		<meta name="twitter:image" content="https://showcase-theta-opal.vercel.app/projects/exemplo-04--notely/preview.png" />
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet" />
-		<link rel="stylesheet" href="./css/style.css" />
-		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4" defer></script>
+    <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon" />
+    <meta
+      name="description"
+      content="Notely sells handmade junk journals stitched by hand from layered papers and ephemera. Personalize yours and start gluing."
+    />
+    <link
+      rel="canonical"
+      href="https://showcase-theta-opal.vercel.app/projects/exemplo-04--notely/"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://showcase-theta-opal.vercel.app/projects/exemplo-04--notely/"
+    />
+    <meta property="og:title" content="Notely | Handmade Junk Journals" />
+    <meta
+      property="og:description"
+      content="Handmade junk journals stitched by hand, with layered papers, ephemera, pockets and tags inside. Fill them, glue in tickets, keep them."
+    />
+    <meta
+      property="og:image"
+      content="https://showcase-theta-opal.vercel.app/projects/exemplo-04--notely/preview.png"
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Showcase" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Notely | Handmade Junk Journals" />
+    <meta
+      name="twitter:description"
+      content="Handmade junk journals stitched by hand, with layered papers, ephemera, pockets and tags inside. Fill them, glue in tickets, keep them."
+    />
+    <meta
+      name="twitter:image"
+      content="https://showcase-theta-opal.vercel.app/projects/exemplo-04--notely/preview.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Caveat:wght@600;700&family=Karla:ital,wght@0,200..800;1,200..800&family=Special+Elite&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"
+      defer
+    ></script>
 
-		<title>Notely - Your Story, Your Notebook | Personalized Design</title>
-</head>
-	<body>
-		<div class="min-h-screen bg-cream overflow-x-hidden">
-			<nav class="shadow-sm" role="navigation" aria-label="Main Navigation">
-				<div
-					class="container mx-auto px-6 py-6 flex justify-between items-center"
-				>
-					<div class="flex items-center gap-2">
-						<div
-							class="w-10 h-10 bg-magenta rounded-full flex items-center justify-center"
+    <title>Notely | Handmade Junk Journals</title>
+  </head>
+  <body>
+    <div class="loader" role="status" aria-label="Loading Notely">
+      <div class="loader__draw-wrap" aria-hidden="true">
+        <img class="loader__logo" src="./assets/logo.webp" alt="" width="160" height="160" fetchpriority="high" />
+      </div>
+      <span class="sr-only">Loading</span>
+    </div>
+    <div class="min-h-screen bg-paper overflow-x-hidden">
+      <nav class="shadow-sm" role="navigation" aria-label="Main Navigation">
+        <div
+          class="container mx-auto px-6 py-6 flex justify-between items-center"
+        >
+          <div class="flex items-center gap-3">
+            <!-- <div
+							class="w-11 h-11 border-2 border-earth rounded-[10px] flex items-center justify-center bg-paper"
 						>
-							<i data-lucide="book-open" class="w-6 h-6 text-cream"></i>
-						</div>
+							<i data-lucide="book-open" class="w-6 h-6 text-earth"></i>
+						</div> -->
 
-						<span class="split text-2xl font-bold text-navy">
-							n&#8205; o&#8205; t&#8205; e&#8205; l&#8205; y&#8205;
-						</span>
-					</div>
-					<ul class="hidden md:flex items-center gap-6 font-medium">
-						<li>
-							<a href="#home" class="hover:text-magenta transition-soft"
-								>Home</a
-							>
-						</li>
-						<li>
-							<a href="#history" class="hover:text-magenta transition-soft"
-								>History</a
-							>
-						</li>
-						<li>
-							<a href="#features" class="hover:text-magenta transition-soft"
-								>Features</a
-							>
-						</li>
-						<li>
-							<a href="#emailSection" class="hover:text-magenta transition-soft"
-								>Contact</a
-							>
-						</li>
-					</ul>
-					<div class="relative">
-						<button
-							class="bg-navy text-cream px-6 py-2.5 rounded-full font-medium hover:bg-opacity-90 transition-all hover:scale-105 cursor-pointer"
-							data-notice-toggle
-						>
-							Shop Now
-						</button>
-						<div class="notice-card" data-notice-card role="dialog" aria-live="polite">
-							<button
-								class="notice-card__close"
-								type="button"
-								aria-label="Fechar aviso"
-								data-notice-close
-							>
-								<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-							</button>
-							<p class="notice-card__text" id="notice-card-text">
-								Aviso: esta página é apenas um template de demonstração (mockup),
-								não é funcional e não está associada a nenhum serviço real.
-							</p>
-						</div>
-					</div>
-				</div>
-			</nav>
+            <span class="font-typewriter text-3xl text-ink">Notely</span>
+          </div>
+          <ul class="hidden md:flex items-center gap-8 font-medium">
+            <li>
+              <a href="#home" class="nav-link is-active" aria-current="true">Home</a>
+            </li>
+            <li>
+              <a href="#features" class="nav-link">Inside</a>
+            </li>
+            <li>
+              <a href="#history" class="nav-link">History</a>
+            </li>
+            <li>
+              <a href="#shop" class="nav-link">Shop</a>
+            </li>
+          </ul>
+          <a href="#shop" class="btn-primary">Shop Now</a>
+        </div>
+      </nav>
 
-			<section class="container mx-auto px-6 pt-16 pb-24 relative">
-				<div
-					id="blob1"
-					class="absolute top-0 right-0 w-96 h-96 bg-yellow rounded-full opacity-40 blur-2xl z-10"
-				></div>
-				<div
-					id="blob2"
-					class="absolute bottom-0 left-0 w-80 h-80 bg-magenta rounded-full opacity-15 blur-3xl z-10"
-				></div>
+      <section
+        id="home"
+        class="hero-section container mx-auto px-6 pt-16 pb-28 relative"
+      >
+        <div class="grid lg:grid-cols-2 gap-16 items-center relative z-20">
+          <div class="relative z-20">
+            <div
+              id="heroBadge"
+              class="stamp inline-flex items-center gap-2 mb-7"
+            >
+              <span class="text-sm">Handmade junk journals</span>
+            </div>
 
-				<div class="max-w-4xl mx-auto text-center relative z-20">
-					<div
-						id="heroBadge"
-						class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full mb-6 shadow-sm"
-					>
-						<i data-lucide="sparkles" class="w-4 h-4 text-magenta"></i>
+            <h1
+              id="heroTitle"
+              class="text-5xl md:text-7xl font-bold text-ink mb-6 leading-[1.05]"
+            >
+              Tell your story<br />
+              in scraps
+            </h1>
 
-						<span class="text-sm font-medium text-navy"
-							>Crafted just for you</span
-						>
-					</div>
+            <p
+              id="heroDescription"
+              class="text-xl text-ink opacity-80 mb-10 max-w-xl leading-relaxed"
+            >
+              We bind each journal by hand from layered papers and ephemera, for you to fill and glue.
+            </p>
 
-					<h1
-						id="heroTitle"
-						class="text-6xl md:text-7xl font-bold text-navy mb-6 leading-tight"
-					>
-						Your story,
-						<br />
-						<span class="text-magenta">your notebook</span>
-					</h1>
+            <div
+              id="heroButtons"
+              class="flex flex-col sm:flex-row gap-4 items-start sm:items-center"
+            >
+              <a href="#features" class="btn-primary text-lg"
+                >Design yours now</a
+              >
+              <a href="#spreads" class="btn-secondary text-lg"
+                >See the spreads</a
+              >
+            </div>
 
-					<p
-						id="heroDescription"
-						class="text-xl text-navy opacity-75 mb-10 max-w-2xl mx-auto leading-relaxed"
-					>
-						Create beautifully personalized notebooks that inspire your
-						creativity. Every page is a blank canvas waiting for your unique
-						ideas.
-					</p>
+            <p class="font-hand text-2xl text-earth mt-6 -rotate-1 origin-left">
+              Add layers and glue however you like
+            </p>
+          </div>
 
-					<div
-						id="heroButtons"
-						class="flex flex-col sm:flex-row gap-4 justify-center items-center"
-					>
-						<button
-							class="bg-magenta text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-opacity-90 transition-all hover:scale-105 shadow-lg hover:shadow-xl cursor-pointer"
-						>
-							Design Yours Now
-						</button>
-						<button
-							class="bg-white text-navy px-8 py-4 rounded-full font-semibold text-lg hover:bg-opacity-90 transition-all hover:scale-105 shadow-md border-2 border-navy cursor-pointer"
-						>
-							See Examples
-						</button>
-					</div>
-				</div>
-			</section>
+          <div class="hero-collage relative w-full max-w-[540px] mx-auto">
+            <figure class="polaroid hero-collage__back" aria-hidden="false">
+              <span class="tape tape--tr"></span>
+              <img
+                src="./assets/product-classic.webp"
+                alt="Mustard-yellow fabric journal with a metal flower clasp and a flower charm bookmark, on a dark surface"
+                loading="lazy"
+                decoding="async"
+                width="520"
+                height="390"
+              />
+            </figure>
 
-			<section class="bg-white py-32 relative overflow-hidden">
-				<svg
-					class="absolute top-0 left-0 w-full"
-					viewBox="0 0 1440 120"
-					preserveAspectRatio="none"
-				>
-					<path
-						d="M0,64 Q360,0 720,64 T1440,64 L1440,0 L0,0 Z"
-						fill="#FFF7E3"
-					/>
-				</svg>
+            <figure class="polaroid hero-collage__front">
+              <span class="tape tape--tl"></span>
+              <img
+                src="./assets/product-pocket.webp"
+                alt="Small brown fabric journal with an exposed stitched spine and deckled pages, on a dark surface"
+                fetchpriority="high"
+                width="520"
+                height="390"
+              />
+              <figcaption class="font-hand">the first one we glued</figcaption>
+              <span class="stamp stamp--corner">handmade edition</span>
+              <div class="archive-label">
+                <span class="tape tape--label"></span>
+                <p><strong>Demo shop.</strong> You cannot buy anything here.</p>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </section>
 
-				<div id="features" class="container mx-auto px-6 pt-8">
-					<div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-						<div
-							class="card text-center p-8 rounded-3xl bg-cream hover:scale-105 hover:transition-transform"
-						>
-							<div
-								class="w-16 h-16 bg-yellow rounded-full flex items-center justify-center mx-auto mb-4"
-							>
-								<i data-lucide="sparkles" class="w-8 h-8 text-navy"></i>
-							</div>
-							<h3 class="text-xl font-bold text-navy mb-3">
-								Fully Customizable
-							</h3>
-							<p class="text-navy opacity-75 leading-relaxed">
-								Choose covers, colors, and add your personal touch to every
-								detail
-							</p>
-						</div>
+      <section class="bg-paper-light py-24 relative overflow-hidden">
+        <div id="features" class="container mx-auto px-6">
+          <div class="max-w-2xl">
+            <h2 class="text-4xl md:text-5xl font-bold text-ink mb-4">
+              Inside a junk journal
+            </h2>
+            <p class="text-lg text-ink opacity-80 leading-relaxed">
+              We start each journal by hand with layered pages. You finish the spreads.
+            </p>
+          </div>
 
-						<div
-							class="card text-center p-8 rounded-3xl bg-cream hover:scale-105 hover:transition-transform"
-						>
-							<div
-								class="w-16 h-16 bg-magenta rounded-full flex items-center justify-center mx-auto mb-4"
-							>
-								<i data-lucide="heart" class="w-8 h-8 text-white"></i>
-							</div>
-							<h3 class="text-xl font-bold text-navy mb-3">Made with Love</h3>
-							<p class="text-navy opacity-75 leading-relaxed">
-								Each notebook is carefully crafted with premium materials
-							</p>
-						</div>
+          <div class="grid md:grid-cols-3 gap-10 max-w-5xl mt-14">
+            <article class="feature-item stitch-top pt-8">
+              <div class="feature-item__icon">
+                <i data-lucide="book-open" class="w-7 h-7"></i>
+              </div>
+              <h3 class="text-xl font-bold text-ink mb-3 mt-5">
+                Handmade binding
+              </h3>
+              <p class="text-ink opacity-80 leading-relaxed">
+                We sew each signature by hand and cover each book ourselves to hold thick, layered pages.
+              </p>
+            </article>
 
-						<div
-							class="card text-center p-8 rounded-3xl bg-cream hover:scale-105 hover:transition-transform"
-						>
-							<div
-								class="w-16 h-16 bg-navy rounded-full flex items-center justify-center mx-auto mb-4"
-							>
-								<i data-lucide="shopping-bag" class="w-8 h-8 text-cream"></i>
-							</div>
-							<h3 class="text-xl font-bold text-navy mb-3">Quick Delivery</h3>
-							<p class="text-navy opacity-75 leading-relaxed">
-								Fast, eco-friendly shipping right to your doorstep
-							</p>
-						</div>
-					</div>
-				</div>
-			</section>
+            <article class="feature-item stitch-top pt-8">
+              <div class="feature-item__icon">
+                <i data-lucide="layers" class="w-7 h-7"></i>
+              </div>
+              <h3 class="text-xl font-bold text-ink mb-3 mt-5">
+                Papers &amp; ephemera
+              </h3>
+              <p class="text-ink opacity-80 leading-relaxed">
+                We gather aged papers, tickets and tags, sort them at our worktable and pack them by hand for your spreads.
+              </p>
+            </article>
 
-			<section id="history" class="py-20">
-				<div class="container mx-auto px-6">
-					<div
-						class="history-wrapper md:grid md:grid-cols-2 md:items-center gap-8"
-					>
-						<div class="history-text max-w-xl">
-							<h2 class="text-4xl font-bold text-navy mb-4">Our History</h2>
-							<p class="text-lg text-navy opacity-85 leading-relaxed mb-4">
-								Notely began as a simple experiment: sketching layouts and notes
-								in well-loved notebooks, then translating those ideas into
-								handcrafted landing pages. Over time, passion for thoughtful
-								details and tactile design led to a distinct voice — warm,
-								confident, and playful.
-							</p>
-							<p class="text-lg text-navy opacity-75 leading-relaxed">
-								We mix analog warmth with digital precision: vintage paper
-								textures, handcrafted typographic touches, and modern
-								interactions — all tuned to make each page feel personal.
-							</p>
-						</div>
+            <article class="feature-item stitch-top pt-8">
+              <div class="feature-item__icon">
+                <i data-lucide="bookmark" class="w-7 h-7"></i>
+              </div>
+              <h3 class="text-xl font-bold text-ink mb-3 mt-5">
+                Pockets &amp; tags
+              </h3>
+              <p class="text-ink opacity-80 leading-relaxed">
+                We sew each pocket and pull-out into the cover by hand, so you can tuck photos and notes inside and see them again.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
 
-						<div class="history-visual flex justify-center">
-							<img
-								src="./assets/mockup.png"
-								alt="Vintage open notebook mockup on desk"
-								title="Vintage open notebook mockup"
-								class="history-image"
-								loading="lazy"
-								decoding="async"
-								width="520"
-								height="390"
-							/>
-						</div>
-					</div>
-				</div>
-			</section>
+      <section id="history" class="py-20">
+        <div class="container mx-auto px-6">
+          <div
+            class="history-wrapper md:grid md:grid-cols-2 md:items-center gap-12"
+          >
+            <div class="history-text max-w-xl">
+              <h2 class="text-4xl font-bold text-ink mb-4">
+                From scraps to kept journals
+              </h2>
+              <p class="text-lg text-ink opacity-85 leading-relaxed mb-4">
+                We started Notely in thrift shops, gluing ticket stubs and old photos into secondhand notebooks. Then we taught ourselves to bind our own journals by hand.
+              </p>
+              <p class="text-lg text-ink opacity-75 leading-relaxed">
+                We bind each journal by hand around vintage paper textures. You write, sketch and glue on its pages.
+              </p>
+            </div>
 
-			<section
-				id="emailSection"
-				class="py-20 bg-gradient-to-b from-white to-cream relative overflow-hidden"
-			>
-				<div
-					class="absolute top-20 left-10 w-24 h-24 border-8 border-yellow rounded-full opacity-50"
-				></div>
-				<div
-					class="absolute bottom-20 right-10 w-32 h-32 border-8 border-magenta rounded-full opacity-30"
-				></div>
+            <figure class="polaroid history-polaroid reveal justify-self-center" style="--reveal-tilt:-2deg">
+              <span class="tape tape--tl"></span>
+              <img
+                src="./assets/history.webp"
+                alt="Hands sewing the spine of a pink fabric journal at a wooden worktable with thread spools, paper stacks and bookbinding tools"
+                loading="lazy"
+                decoding="async"
+                width="520"
+                height="390"
+              />
+              <figcaption class="font-hand">
+                our worktable, most days
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
 
-				<div class="container mx-auto px-6">
-					<div class="max-w-3xl mx-auto text-center">
-						<h2 class="text-4xl md:text-5xl font-bold text-navy mb-6">
-							Start creating today
-						</h2>
-						<p class="text-lg text-navy opacity-75 mb-8">
-							Join thousands of happy creators who've made their perfect
-							notebook
-						</p>
+      <section id="shop" class="py-24 bg-kraft-light relative overflow-hidden">
+        <div class="container mx-auto px-6">
+          <div class="stitch-divider mb-14"></div>
+          <div class="max-w-3xl mx-auto text-center mb-14">
+            <h2 class="text-4xl md:text-5xl font-bold text-ink mb-6">
+              Make your first spread
+            </h2>
+            <p class="text-lg text-ink opacity-80">
+              Pick a journal we bound by hand, or start with the kit. We pack each order ourselves, ready for glue.
+            </p>
+          </div>
 
-						<form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
-							<input
-								type="email"
-								placeholder="Enter your email"
-								required
-								class="flex-1 px-6 py-4 rounded-full border-2 border-navy focus:outline-none focus:border-magenta text-navy placeholder-navy placeholder-opacity-50"
-							/>
-							<button
-								type="submit"
-								class="bg-yellow text-navy px-8 py-4 rounded-full font-semibold hover:bg-opacity-90 transition-all hover:scale-105 shadow-lg flex items-center justify-center gap-2"
-							>
-								<i data-lucide="mail" class="w-5 h-5"></i>
-							</button>
-						</form>
-					</div>
-				</div>
-			</section>
+          <div class="grid md:grid-cols-3 gap-10 max-w-5xl mx-auto">
+            <article class="product-card polaroid reveal flex flex-col" style="--reveal-tilt:-2deg">
+              <span class="tape tape--tl"></span>
+              <div class="relative">
+                <img
+                  src="./assets/products/product-pocket-blue.webp"
+                  alt="Blue fabric journal with a metal ship-wheel clasp, exposed stitched spine and a braided cord bookmark"
+                  loading="lazy"
+                  decoding="async"
+                  width="800"
+                  height="600"
+                />
+                <span class="price-tag font-hand">
+                  <span class="tape tape--label"></span>
+                  $24
+                </span>
+              </div>
+              <div class="flex flex-col flex-1 px-2 pt-7 pb-3">
+                <h3 class="text-xl font-bold text-ink mb-2">Pocket Journal</h3>
+                <p class="text-ink opacity-80 leading-relaxed mb-5">
+                  We stitch this small journal by hand and clasp it with a
+                  flower. Slip it in your bag or pocket.
+                </p>
+                <button
+                  type="button"
+                  class="btn-secondary mt-auto cursor-pointer"
+                >
+                  View details
+                </button>
+              </div>
+            </article>
 
-			<section class="bg-navy py-16 relative overflow-hidden">
-				<svg
-					class="absolute top-0 left-0 w-full"
-					viewBox="0 0 1440 60"
-					preserveAspectRatio="none"
-				>
-					<path
-						d="M0,32 Q360,0 720,32 T1440,32 L1440,0 L0,0 Z"
-						fill="#FFF7E3"
-					/>
-				</svg>
+            <article class="product-card polaroid reveal flex flex-col" style="--reveal-tilt:1deg">
+              <span class="tape tape--tl"></span>
+              <div class="relative">
+                <img
+                  src="./assets/products/product-pocket-pink.webp"
+                  alt="Pink fabric journal with a metal flower clasp on a leather strap, exposed stitched spine and a braided cord bookmark"
+                  loading="lazy"
+                  decoding="async"
+                  width="800"
+                  height="600"
+                />
+                <span class="price-tag font-hand">
+                  <span class="tape tape--label"></span>
+                  $38
+                </span>
+                <span class="stamp stamp--corner stamp-in">most loved</span>
+              </div>
+              <div class="flex flex-col flex-1 px-2 pt-7 pb-3">
+                <h3 class="text-xl font-bold text-ink mb-2">
+                  Classic Junk Journal
+                </h3>
+                <p class="text-ink opacity-80 leading-relaxed mb-5">
+                  We hand-bind this journal around deckled, tea-stained pages, then add a leather clasp and leaf charm. Layer photos and tickets between its pages.
+                </p>
+                <button
+                  type="button"
+                  class="btn-secondary mt-auto cursor-pointer"
+                >
+                  View details
+                </button>
+              </div>
+            </article>
 
-				<div class="container mx-auto px-6 pt-8">
-					<div
-						class="grid md:grid-cols-2 gap-12 items-center max-w-5xl mx-auto"
-					>
-						<div id="storyText">
-							<h2 class="text-4xl font-bold text-cream mb-4">
-								Every notebook tells a story
-							</h2>
-							<p class="text-cream opacity-90 text-lg leading-relaxed mb-6">
-								Whether you're journaling, sketching, planning, or dreaming,
-								your notebook should be as unique as you are. Let's create
-								something special together.
-							</p>
-							<button
-								class="bg-magenta text-white px-8 py-3 rounded-full font-semibold hover:bg-opacity-90 transition-all hover:scale-105 cursor-pointer"
-							>
-								Start Designing
-							</button>
-						</div>
+            <article class="product-card polaroid reveal flex flex-col" style="--reveal-tilt:-1deg">
+              <span class="tape tape--tl"></span>
+              <div class="relative">
+                <img
+                  src="./assets/products/product-pocket-green.webp"
+                  alt="Green fabric journal with a metal leaf clasp, exposed stitched spine and a braided cord bookmark"
+                  loading="lazy"
+                  decoding="async"
+                  width="800"
+                  height="600"
+                />
+                <span class="price-tag font-hand">
+                  <span class="tape tape--label"></span>
+                  $14
+                </span>
+              </div>
+              <div class="flex flex-col flex-1 px-2 pt-7 pb-3">
+                <h3 class="text-xl font-bold text-ink mb-2">Ephemera Kit</h3>
+                <p class="text-ink opacity-80 leading-relaxed mb-5">
+                  We cut, sort and pack papers, tags, stamps and lace into kits by hand. Start gluing as soon as yours arrives.
+                </p>
+                <button
+                  type="button"
+                  class="btn-secondary mt-auto cursor-pointer"
+                >
+                  View details
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
 
-						<div class="relative">
-							<div
-								class="w-full aspect-square bg-yellow rounded-full opacity-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 blur-2xl"
-							></div>
-							<div class="relative bg-cream rounded-3xl p-8 shadow-2xl">
-								<div class="space-y-4">
-									<div
-										class="story-bar h-4 bg-magenta rounded-full w-3/4"
-									></div>
-									<div class="story-bar h-4 bg-yellow rounded-full w-1/2"></div>
-									<div class="story-bar h-4 bg-navy rounded-full w-5/6"></div>
-									<div class="mt-8 grid grid-cols-2 gap-4">
-										<div
-											class="story-square aspect-square bg-yellow rounded-2xl"
-										></div>
-										<div
-											class="story-square aspect-square bg-magenta rounded-2xl"
-										></div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
+      <section id="spreads" class="bg-olive py-24 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+          <div
+            class="grid lg:grid-cols-2 gap-14 items-center max-w-5xl mx-auto"
+          >
+            <div id="storyText">
+              <h2 class="text-4xl font-bold text-paper mb-4">
+                Open a page and start layering
+              </h2>
+              <p class="text-paper opacity-90 text-lg leading-relaxed mb-6">
+                You journal, sketch, plan and glue ticket stubs into spreads we bound by hand. You decide what each page holds.
+              </p>
+              <a href="#shop" class="btn-light">Start your first spread</a>
+            </div>
 
-			<footer class="bg-navy py-8">
-				<div class="container mx-auto px-6 text-center">
-					<p class="text-cream opacity-75 mt-2">
-						© 2025 notely. Made with
+            <div class="spreads-collage relative pb-12">
+              <figure class="polaroid spread-card reveal relative" style="--reveal-tilt:-2deg">
+                <span class="tape tape--tl"></span>
+                <img
+                  src="./assets/spread-pressed-flowers.webp"
+                  alt="Open junk journal spread with pressed flowers, lace, handwritten notes and a tag glued on pink and cream pages"
+                  loading="lazy"
+                  decoding="async"
+                  width="520"
+                  height="390"
+                />
+                <figcaption class="font-hand">a spread in progress…</figcaption>
+              </figure>
 
-						<i data-lucide="heart" class="w-4 h-4 inline text-magenta"></i> for
-						creative minds
-					</p>
+              <figure class="polaroid spread-card spreads-collage__small reveal" style="--reveal-tilt:6deg">
+                <span class="tape tape--tr"></span>
+                <img
+                  src="./assets/product-ephemera.webp"
+                  alt="Closed pink fabric journal with a leather buckle strap, exposed stitched spine and a flower charm bookmark cord"
+                  loading="lazy"
+                  decoding="async"
+                  width="520"
+                  height="390"
+                />
+                <span class="stamp stamp--corner stamp-in">ephemera inside</span>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
 
-					<a href="../../index.html" class="back-button">← Voltar ao Showcase</a>
-				</div>
-			</footer>
-		</div>
+      <footer class="bg-olive-deep py-10">
+        <div class="container mx-auto px-6 text-center">
+          <img
+            src="./assets/logo.webp"
+            alt="Notely"
+            width="160"
+            height="160"
+            class="mx-auto mb-6"
+            loading="lazy"
+            decoding="async"
+          />
+          <p class="text-paper opacity-80">
+            © 2025 Notely. We make handmade junk journals
 
-		<script src="https://unpkg.com/lucide@latest" defer></script>
-		<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+            <i data-lucide="heart" class="w-4 h-4 inline text-terra-light"></i>
+            for creative minds
+          </p>
 
-		<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+          <a href="../../index.html" class="back-button"
+            >← Voltar ao Showcase</a
+          >
+        </div>
+      </footer>
+    </div>
 
-		<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
-
-		<script src="./js/script.js" defer></script>
-	<!-- Cookie consent -->
-</body>
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script src="./js/script.js" defer></script>
+  </body>
 </html>

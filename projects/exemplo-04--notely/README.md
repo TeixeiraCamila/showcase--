@@ -1,12 +1,12 @@
 # Notely
 
-E-commerce landing page for personalized notebooks with Tailwind CSS and GSAP animations.
+Notely is a demo storefront for junk journals we bind by hand. Shoppers pick a handmade journal or an ephemera kit we pack ourselves, then open the spreads to see how layered pages look.
 
 ## Stack
 
 - HTML5 semântico
 - Tailwind CSS
-- GSAP
+- Lucide icons
 
 ## Estrutura
 
