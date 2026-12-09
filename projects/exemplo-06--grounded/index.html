@@ -103,6 +103,26 @@
     <script src="./js/script.js" defer></script>
   </head>
   <body class="bg-moonlight text-twilight">
+    <!-- Loader -->
+    <div id="loader" role="status" aria-label="Loading">
+      <div class="loader__circle" aria-hidden="true">
+        <img
+          src="./assets/imgs/logo-loader.png"
+          alt=""
+          class="loader__logo"
+          width="96"
+          height="96"
+          fetchpriority="high"
+          decoding="async"
+        />
+      </div>
+      <p class="loader__title">Blue Tone Retreats</p>
+      <p class="loader__hint">Breathe in, breathe out</p>
+      <div class="loader__bar" aria-hidden="true">
+        <span class="loader__bar-fill"></span>
+      </div>
+    </div>
+
     <!-- Navigation -->
     <nav
       id="navbar"
@@ -761,175 +781,209 @@
     </section>
 
     <!-- Benefits Section -->
-    <section id="benefits" class="py-24 px-6 bg-twilight">
+    <section
+      id="benefits"
+      class="py-24 px-6"
+      aria-labelledby="benefits-title"
+    >
       <div class="container mx-auto max-w-7xl">
-        <div id="benefits-heading" class="text-center mb-16 gsap-slide">
-          <span class="text-moonlight text-sm uppercase tracking-widest font-semibold"
-            >The Benefits</span
+        <div id="benefits-heading" class="benefit-reveal text-center mb-16">
+          <span
+            class="text-amber-sunset text-sm uppercase tracking-widest font-bold"
+            >Why breathwork</span
           >
-          <h2 class="font-serif text-4xl md:text-5xl text-moonlight mt-4 mb-6">
-            Transform Your Life Through Breath
+          <h2
+            id="benefits-title"
+            class="font-serif text-4xl md:text-5xl text-moonlight mt-4 mb-6"
+          >
+            How Breathwork Can Help
           </h2>
-          <div class="w-24 h-1 bg-amber-sunset mx-auto"></div>
+          <div
+            class="benefits-rule w-24 h-1 bg-amber-sunset mx-auto mb-6"
+            aria-hidden="true"
+          ></div>
+          <p class="text-moonlight text-lg leading-relaxed max-w-2xl mx-auto">
+            Gentle, guided breathing helps your body slow down. Here’s what
+            many people notice.
+          </p>
         </div>
 
-        <div id="benefits-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Benefit 1 -->
-          <div
-            class="benefit-card gsap-slide group relative bg-gradient-to-br from-moss/10 to-transparent border-l-4 border-moss p-8 rounded-r-2xl hover:bg-moss/5 transition-all duration-300"
-            id="benefit-stress"
-            data-testid="benefit-card-stress"
+        <div id="benefits-grid" class="grid gap-6 lg:grid-cols-2">
+          <!-- Benefício em destaque -->
+          <article
+            id="benefit-calmer"
+            data-testid="benefit-card-calmer"
+            class="benefit-reveal flex flex-col rounded-2xl border-2 border-amber-sunset bg-white/10 p-8 shadow-xl"
           >
-            <div class="flex items-start space-x-4">
-              <div class="flex-shrink-0">
-                <i data-lucide="smile" class="w-10 h-10 text-moss"></i>
-              </div>
+            <div class="flex items-start gap-4">
+              <i
+                data-lucide="wind"
+                class="w-10 h-10 shrink-0 text-amber-sunset"
+                aria-hidden="true"
+              ></i>
               <div>
-                <h3
-                  class="font-serif text-2xl text-moonlight mb-2 group-hover:text-moss transition-colors"
-                >
-                  Reduce Stress & Anxiety
+                <h3 class="font-serif text-3xl text-moonlight mb-2">
+                  Feel calmer
                 </h3>
-                <p class="text-moonlight/80 leading-relaxed">
-                  Activate your parasympathetic nervous system, naturally
-                  lowering cortisol and promoting deep relaxation.
+                <p class="text-moonlight leading-relaxed text-base">
+                  Slow, steady breathing can help your body wind down. Many
+                  people leave a session with softer shoulders and a quieter
+                  mind.
                 </p>
               </div>
             </div>
-          </div>
 
-          <!-- Benefit 2 -->
-          <div
-            class="benefit-card gsap-slide group relative bg-gradient-to-br from-amber-sunset/10 to-transparent border-l-4 border-amber-sunset p-8 rounded-r-2xl hover:bg-amber-sunset/5 transition-all duration-300"
-            id="benefit-clarity"
-            data-testid="benefit-card-clarity"
-          >
-            <div class="flex items-start space-x-4">
-              <div class="flex-shrink-0">
-                <i data-lucide="brain" class="w-10 h-10 text-amber-sunset"></i>
-              </div>
-              <div>
-                <h3
-                  class="font-serif text-2xl text-moonlight mb-2 group-hover:text-amber-sunset transition-colors"
+            <div class="mt-8 flex flex-1 items-center justify-center py-4">
+              <div
+                id="breathing-card-circle"
+                class="breathing-circle flex h-44 w-44 items-center justify-center rounded-full border-2 border-amber-sunset/70 bg-amber-sunset/25"
+                role="img"
+                aria-label="Decorative breathing guide: breathe in for 4 seconds, breathe out for 6"
+              >
+                <span
+                  id="breathing-card-phase"
+                  class="px-3 text-center font-serif text-xl text-moonlight"
+                  aria-hidden="true"
+                  >Breathe in</span
                 >
-                  Enhance Mental Clarity
-                </h3>
-                <p class="text-moonlight/80 leading-relaxed">
-                  Increase oxygen flow to the brain, improving focus,
-                  creativity, and cognitive performance.
-                </p>
               </div>
             </div>
-          </div>
 
-          <!-- Benefit 3 -->
-          <div
-            class="benefit-card gsap-slide group relative bg-gradient-to-br from-moss/10 to-transparent border-l-4 border-moss p-8 rounded-r-2xl hover:bg-moss/5 transition-all duration-300"
-            id="benefit-emotional"
-            data-testid="benefit-card-emotional"
-          >
-            <div class="flex items-start space-x-4">
-              <div class="flex-shrink-0">
-                <i data-lucide="heart" class="w-10 h-10 text-moss"></i>
-              </div>
-              <div>
-                <h3
-                  class="font-serif text-2xl text-moonlight mb-2 group-hover:text-moss transition-colors"
-                >
-                  Emotional Release
-                </h3>
-                <p class="text-moonlight/80 leading-relaxed">
-                  Safely process and release stored emotions, trauma, and
-                  energetic blockages held in the body.
-                </p>
-              </div>
+            <div class="mt-6 text-center">
+              <button
+                type="button"
+                id="breathing-card-toggle"
+                aria-pressed="false"
+                class="inline-flex min-h-11 items-center rounded-full border-2 border-amber-sunset px-6 py-2 font-semibold text-moonlight transition-colors hover:bg-amber-sunset/15"
+              >
+                Pause animation
+              </button>
             </div>
-          </div>
+          </article>
 
-          <!-- Benefit 4 -->
-          <div
-            class="benefit-card gsap-slide group relative bg-gradient-to-br from-amber-sunset/10 to-transparent border-l-4 border-amber-sunset p-8 rounded-r-2xl hover:bg-amber-sunset/5 transition-all duration-300"
-            id="benefit-energy"
-            data-testid="benefit-card-energy"
-          >
-            <div class="flex items-start space-x-4">
-              <div class="flex-shrink-0">
-                <i data-lucide="zap" class="w-10 h-10 text-amber-sunset"></i>
+          <!-- Benefícios secundários -->
+          <ul class="grid gap-6 sm:grid-cols-2">
+            <li
+              id="benefit-sleep"
+              data-testid="benefit-card-sleep"
+              class="benefit-reveal rounded-2xl border border-moonlight/15 bg-white/5 p-8"
+            >
+              <div class="flex items-start gap-4">
+                <i
+                  data-lucide="moon"
+                  class="w-10 h-10 shrink-0 text-amber-sunset"
+                  aria-hidden="true"
+                ></i>
+                <div>
+                  <h3 class="font-serif text-2xl text-moonlight mb-2">
+                    Wind down at night
+                  </h3>
+                  <p class="text-moonlight leading-relaxed text-base">
+                    Evening practices can help you slow down before bed. Many
+                    people find it easier to switch off.
+                  </p>
+                </div>
               </div>
-              <div>
-                <h3
-                  class="font-serif text-2xl text-moonlight mb-2 group-hover:text-amber-sunset transition-colors"
-                >
-                  Boost Energy Levels
-                </h3>
-                <p class="text-moonlight/80 leading-relaxed">
-                  Optimize cellular oxygenation and increase vitality, leaving
-                  you feeling energized and alive.
-                </p>
-              </div>
-            </div>
-          </div>
+            </li>
 
-          <!-- Benefit 5 -->
-          <div
-            class="benefit-card gsap-slide group relative bg-gradient-to-br from-moss/10 to-transparent border-l-4 border-moss p-8 rounded-r-2xl hover:bg-moss/5 transition-all duration-300"
-            id="benefit-sleep"
-            data-testid="benefit-card-sleep"
-          >
-            <div class="flex items-start space-x-4">
-              <div class="flex-shrink-0">
-                <i data-lucide="moon" class="w-10 h-10 text-moss"></i>
+            <li
+              id="benefit-clarity"
+              data-testid="benefit-card-clarity"
+              class="benefit-reveal rounded-2xl border border-moonlight/15 bg-white/5 p-8"
+            >
+              <div class="flex items-start gap-4">
+                <i
+                  data-lucide="brain"
+                  class="w-10 h-10 shrink-0 text-amber-sunset"
+                  aria-hidden="true"
+                ></i>
+                <div>
+                  <h3 class="font-serif text-2xl text-moonlight mb-2">
+                    Focus more easily
+                  </h3>
+                  <p class="text-moonlight leading-relaxed text-base">
+                    Slow breathing can help you settle your attention. Many
+                    people use it before a big meeting or a long day at the
+                    desk.
+                  </p>
+                </div>
               </div>
-              <div>
-                <h3
-                  class="font-serif text-2xl text-moonlight mb-2 group-hover:text-moss transition-colors"
-                >
-                  Improve Sleep Quality
-                </h3>
-                <p class="text-moonlight/80 leading-relaxed">
-                  Regulate your circadian rhythm and nervous system for deeper,
-                  more restorative sleep.
-                </p>
-              </div>
-            </div>
-          </div>
+            </li>
 
-          <!-- Benefit 6 -->
-          <div
-            class="benefit-card gsap-slide group relative bg-gradient-to-br from-amber-sunset/10 to-transparent border-l-4 border-amber-sunset p-8 rounded-r-2xl hover:bg-amber-sunset/5 transition-all duration-300"
-            id="benefit-immunity"
-            data-testid="benefit-card-immunity"
-          >
-            <div class="flex items-start space-x-4">
-              <div class="flex-shrink-0">
-                <i data-lucide="shield" class="w-10 h-10 text-amber-sunset"></i>
+            <li
+              id="benefit-energy"
+              data-testid="benefit-card-energy"
+              class="benefit-reveal rounded-2xl border border-moonlight/15 bg-white/5 p-8"
+            >
+              <div class="flex items-start gap-4">
+                <i
+                  data-lucide="zap"
+                  class="w-10 h-10 shrink-0 text-amber-sunset"
+                  aria-hidden="true"
+                ></i>
+                <div>
+                  <h3 class="font-serif text-2xl text-moonlight mb-2">
+                    Feel more energized
+                  </h3>
+                  <p class="text-moonlight leading-relaxed text-base">
+                    Some people feel more awake and steady after a session.
+                  </p>
+                </div>
               </div>
-              <div>
-                <h3
-                  class="font-serif text-2xl text-moonlight mb-2 group-hover:text-amber-sunset transition-colors"
-                >
-                  Strengthen Immunity
-                </h3>
-                <p class="text-moonlight/80 leading-relaxed">
-                  Support your immune system through improved circulation and
-                  lymphatic drainage.
-                </p>
+            </li>
+
+            <li
+              id="benefit-emotional"
+              data-testid="benefit-card-emotional"
+              class="benefit-reveal rounded-2xl border border-moonlight/15 bg-white/5 p-8"
+            >
+              <div class="flex items-start gap-4">
+                <i
+                  data-lucide="heart"
+                  class="w-10 h-10 shrink-0 text-amber-sunset"
+                  aria-hidden="true"
+                ></i>
+                <div>
+                  <h3 class="font-serif text-2xl text-moonlight mb-2">
+                    Make space for feelings
+                  </h3>
+                  <p class="text-moonlight leading-relaxed text-base">
+                    A guided, supported setting helps you notice tension and
+                    move through it at your own pace. No pressure to share.
+                  </p>
+                </div>
               </div>
-            </div>
-          </div>
+            </li>
+          </ul>
         </div>
 
-        <!-- CTA in Benefits -->
-        <div id="benefits-cta" class="text-center mt-16 gsap-slide">
-          <p class="text-moonlight/80 text-lg mb-6">
-            Ready to experience these benefits for yourself?
+        <!-- Aviso de segurança -->
+        <div
+          class="benefit-reveal mt-10 flex items-start gap-4 rounded-2xl border border-amber-sunset/50 bg-amber-sunset/10 p-6"
+        >
+          <i
+            data-lucide="shield"
+            class="mt-1 h-8 w-8 shrink-0 text-amber-sunset"
+            aria-hidden="true"
+          ></i>
+          <p class="text-moonlight text-base leading-relaxed">
+            <strong class="font-semibold">A note on safety:</strong>
+            Breathwork isn’t medical treatment. If you’re pregnant or have a
+            heart, lung, or seizure condition, talk to your doctor first.
+          </p>
+        </div>
+
+        <!-- CTA -->
+        <div id="benefits-cta" class="benefit-reveal text-center mt-12">
+          <p class="text-moonlight text-lg mb-6">
+            Not sure where to start? Tell us what you need.
           </p>
           <a
             href="#contact"
-            class="inline-block bg-amber-sunset text-twilight px-10 py-4 rounded-full text-lg font-semibold hover:bg-moss transition-all hover-lift"
+            class="inline-flex min-h-12 items-center bg-amber-sunset text-twilight px-10 py-4 rounded-full text-lg font-semibold hover:bg-moss transition-all hover-lift"
             data-testid="benefits-cta-button"
           >
-            Start Your Practice Today
+            Request a spot
           </a>
         </div>
       </div>
@@ -1516,6 +1570,7 @@
     <!-- Noscript fallback -->
     <noscript>
       <style>
+        #loader { display: none; }
         .js-only { display: none; }
         .parallax { background-attachment: scroll; }
       </style>

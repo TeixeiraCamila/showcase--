@@ -5,7 +5,7 @@
 | Token | Hex | Uso sugerido |
 |---|---|---|
 | `--color-twilight` | `#26466d` | Cor principal, textos fortes, fundos, links e ações |
-| `--color-moonlight` | `#e7ebd7` | Fundo claro, áreas de respiro e texto sobre fundos escuros |
+| `--color-moonlight` | `#f2efe6` | Fundo claro, áreas de respiro e texto sobre fundos escuros |
 | `--color-amber-sunset` | `#e0a866` | Destaques, CTAs secundários, estados de hover e acentos |
 | `--color-moss` | `#baa45c` | Acentos naturais, ícones, badges e elementos de apoio |
 
@@ -49,7 +49,7 @@ color: var(--color-moss);
 | Página | `--color-moonlight` | `--color-twilight` |
 | Header | `--color-twilight` | `--color-moonlight` |
 | Footer | `--color-twilight` | `--color-moonlight` |
-| Card claro | `#f4f5e9` ou `--color-moonlight` | `--color-twilight` |
+| Card claro | `#f7f4ec` ou `--color-moonlight` | `--color-twilight` |
 | Destaque | `--color-amber-sunset` | `--color-twilight` |
 | Destaque secundário | `--color-moss` | `--color-twilight` |
 
@@ -439,7 +439,7 @@ Em header escuro:
 ```css
 :root {
   --color-twilight: #26466d;
-  --color-moonlight: #e7ebd7;
+  --color-moonlight: #f2efe6;
   --color-amber-sunset: #e0a866;
   --color-moss: #baa45c;
 
