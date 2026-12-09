@@ -34,11 +34,6 @@ js/config.js
 .vscode/
 .idea/
 
-# OS
-.DS_Store
-Thumbs.db
-
-# Build output
 dist/
 build/
 
@@ -62,4 +57,3 @@ coverage/
 .teste.md
 skills-lock.json
 
-/analises
