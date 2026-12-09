@@ -22,6 +22,14 @@
   <meta name="twitter:title" content="Landing Page Template">
   <meta name="twitter:description" content="Modern landing page template with smooth animations, responsive design and underwater theme.">
   <meta name="twitter:image" content="https://showcase-theta-opal.vercel.app/projects/exemplo-12/preview.png">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
   <link rel="stylesheet" href="./css/style.css">
 </head>
 
@@ -66,7 +74,7 @@
       </div>
       <div class="feature__image">
         <img src="./assets/cavalo.svg" alt="Horse illustration" width="400" height="400" decoding="async">
-        <div class="bubbles-container"></div>
+        <div class="bubbles-container" aria-hidden="true"></div>
       </div>
     </div>
   </section>
@@ -75,7 +83,6 @@
     <div class="container container--flex">
       <div class="hero__image">
         <img src="./assets/baleia.svg" alt="Whale illustration" width="400" height="400" decoding="async">
-        <div class="bubbles-container"></div>
       </div>
       <div class="hero__content">
         <span class="hero__text">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Numquam non eius a ratione
@@ -95,18 +102,23 @@
       </div>
       <div class="hero__image">
         <img src="./assets/araia.svg" alt="Ray fish illustration" width="400" height="400" decoding="async">
+        <div class="bubbles-container" aria-hidden="true"></div>
       </div>
     </div>
   </section>
 
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__container">
+      <a href="../../index.html" class="back-button">← Voltar ao Showcase</a>
+      <p id="notice-dialog-text" class="notice-dialog__text">
+        Aviso: esta página é apenas um template de demonstração (mockup),
+        não é funcional e não está associada a nenhum serviço real.
+      </p>
+    </div>
+  </footer>
+
   <script src="./js/script.js"></script>
-<footer role="contentinfo">
-  <a href="../../index.html" class="back-button">← Voltar ao Showcase</a>
-  <p id="notice-dialog-text" class="notice-dialog__text">
-    Aviso: esta página é apenas um template de demonstração (mockup),
-    não é funcional e não está associada a nenhum serviço real.
-  </p>
-</footer>
+  <script type="module" src="./js/bubbles.js"></script>
 
 </body>
 
